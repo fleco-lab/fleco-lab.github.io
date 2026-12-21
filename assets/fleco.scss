@@ -54,7 +54,7 @@ code { color: $fleco-rust; background: transparent; }
 
 // ---------- Navbar (dark green, white logo) ----------
 .navbar { padding-top: 0.35rem; padding-bottom: 0.35rem; box-shadow: none; border-bottom: 3px solid $fleco-terracotta; }
-.navbar .navbar-brand .navbar-logo { max-height: 66px; height: 66px; min-height: 0; object-fit: contain; }
+.navbar .navbar-brand .navbar-logo { max-height: 92px; height: 92px; min-height: 0; object-fit: contain; }
 .navbar .nav-link { font-family: "Noto Sans", sans-serif; font-size: 0.95rem; }
 .navbar .nav-link.active { color: $fleco-rust !important; }
 
@@ -195,3 +195,19 @@ main h2 { padding-bottom: 0.5rem; border-bottom: 3px solid $fleco-terracotta; di
 table.alumni td, table.alumni th { padding: 0.5rem 0.75rem 0.5rem 0; }
 .band h2, .section-head h2, .banner h2 { border-bottom: none; display: block; padding-bottom: 0; }
 .img-ph.wide { margin-bottom: 1.5rem; }
+
+// Plain name lists (collaborators, visitors)
+.people-list { list-style: none; padding-left: 0; margin: 0.8rem 0 1.2rem; }
+.people-list li { padding: 0.45rem 0; border-bottom: 1px solid $fleco-green-200; }
+.people-list .inst { color: $fleco-green-700; }
+.people-list .meta { color: $fleco-grey; font-size: 0.9rem; }
+
+// Publication list
+.publications h3 { font-size: 1.1rem; color: $fleco-rust; margin: 1.8rem 0 0.6rem; }
+.publications h3 .anchorjs-link { display: none; }
+.publications ul { padding-left: 0; list-style: none; }
+.publications li { margin-bottom: 0.85rem; font-size: 0.95rem; line-height: 1.55; }
+.publications li strong { color: $fleco-green-900; font-weight: 600; }
+
+// Instagram link on the home page
+.social { margin-top: 1rem; }

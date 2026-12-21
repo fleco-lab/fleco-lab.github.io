@@ -32,21 +32,36 @@ One or two paragraphs.
 
 ## Projects
 
+### Active projects
+
 <ul class="entries">
 <li>
 **Project acronym, full title**<br>
 <span class="meta">Funder · reference · start–end years · role of the group (PI / partner)</span>
 
 ::: {.todo}
-One sentence on the project. Repeat this block for each project.
+One sentence on the project. Repeat this block for each active project.
+:::
+</li>
+</ul>
+
+### Past projects
+
+<ul class="entries">
+<li>
+**Project acronym, full title**<br>
+<span class="meta">Funder · reference · years · role</span>
+
+::: {.todo}
+One sentence on the project. Repeat this block for each past project.
 :::
 </li>
 </ul>
 
 ## Publications
 
-::: {.todo}
-Choose one: (a) a link to Google Scholar / ORCID only, or (b) a list of selected publications here. If (b), send the references (or a BibTeX file) and we will format them.
-:::
+Full list on [ORCID](https://orcid.org/0000-0001-7687-4546).
 
-Full list on [Google Scholar](#) and [ORCID](#).
+::: {.publications}
+{{< include _publications.md >}}
+:::

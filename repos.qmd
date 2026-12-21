@@ -3,19 +3,24 @@ title: "Repos"
 subtitle: "Code, data and tools"
 ---
 
-We share the code and data behind our work whenever we can.
-
-::: {.todo}
-Link to the group's GitHub account or organisation, and add one entry per repository below.
-:::
+We share the code and data behind our work whenever we can. Code lives on [GitHub](https://github.com/AndreaDuane) and data and archived software on [Zenodo](https://zenodo.org/search?q=creators.orcid%3A%220000-0001-7687-4546%22).
 
 ## Software and code
 
 <ul class="entries">
 <li>
-[**repository-name**](https://github.com/)<br>
-<span class="meta">R / Python · licence</span><br>
-One line on what it does and which paper it supports.
+[**FireRuns**](https://github.com/AndreaDuane/FireRuns)<br>
+<span class="meta">R package · GPL-3 · [doi:10.5281/zenodo.10689947](https://doi.org/10.5281/zenodo.10689947)</span><br>
+Calculates fire runs (maximum spread runs) from an isochrone map and a wind direction table.
+</li>
+<li>
+[**MedfireAran**](https://github.com/AndreaDuane/MedfireAran)<br>
+<span class="meta">SELES model · MIT · documentation: [doi:10.5281/zenodo.11238569](https://doi.org/10.5281/zenodo.11238569)</span><br>
+Fire regime simulation model for the Aran Valley (Pyrenees), used to explore how climate and management, including prescribed burning, shape future fire regimes.
+</li>
+<li>
+[**Comparison and validation of shrub biomass maps for California**](https://doi.org/10.5281/zenodo.23559050)<br>
+<span class="meta">Workflow · Zenodo · 2026</span>
 </li>
 </ul>
 
@@ -23,8 +28,44 @@ One line on what it does and which paper it supports.
 
 <ul class="entries">
 <li>
-[**Dataset title**](#)<br>
-<span class="meta">Repository (Zenodo, Dryad, ...) · DOI · year</span><br>
-One line on what the dataset contains.
+[**Portfolio of future climate change scenarios**](https://doi.org/10.5281/zenodo.11083641)<br>
+<span class="meta">Moghli, Karali, Varotsos, Giannakopoulos, Brotons, Duane · Zenodo · 2024</span>
+</li>
+<li>
+[**Historic Vegetation Map Central Valley**](https://doi.org/10.5281/zenodo.10408282)<br>
+<span class="meta">Duane · Zenodo · 2023</span>
+</li>
+<li>
+[**BpS California**](https://doi.org/10.5281/zenodo.10408238)<br>
+<span class="meta">Duane · Zenodo · 2023</span>
+</li>
+<li>
+[**'Megafire'—you may not like it, but you cannot avoid it**](https://doi.org/10.5281/zenodo.14020711)<br>
+<span class="meta">Linley et al. · data for the 2025 paper in *Global Ecology and Biogeography* · Zenodo · 2025</span>
+</li>
+<li>
+[**What do you mean, 'megafire'?**](https://doi.org/10.5281/zenodo.6252145)<br>
+<span class="meta">Linley et al. · data for the 2022 paper in *Global Ecology and Biogeography* · Zenodo · 2022</span>
+</li>
+</ul>
+
+## Reports
+
+<ul class="entries">
+<li>
+[**Integrated fire management model: recommendations for sustainable fire management (prescribed or natural) and best practices for new legal framework and social awareness**](https://doi.org/10.5281/zenodo.15756537)<br>
+<span class="meta">Vilà Vilardell et al. · FIRE-RES deliverable D1.10 · Zenodo · 2025</span>
+</li>
+<li>
+[**Adapted long-term climate change projections and seasonal forecasts**](https://doi.org/10.5281/zenodo.10211205)<br>
+<span class="meta">Moghli et al. · FIRE-RES deliverable D1.5 · Zenodo · 2023</span>
+</li>
+<li>
+[**Summary for policymakers of the project FirESmart**](https://doi.org/10.5281/zenodo.7517623)<br>
+<span class="meta">Regos et al. · Zenodo · 2023</span>
+</li>
+<li>
+[**El model MEDFIRE Val d'Aran. Disseny, inicialització, simulació i resultats**](https://doi.org/10.5281/zenodo.11238569)<br>
+<span class="meta">Duane, Brotons, Oliveres, Aquilué · in Catalan · Zenodo · 2020</span>
 </li>
 </ul>
