@@ -28,6 +28,37 @@ guardar las fotos con estos nombres y la web las usa sola:
 
 Mientras no existan, las bandas salen en verde oscuro.
 
+## Cómo actualizar la web
+
+Hay tres maneras. Las tres acaban igual: cada cambio que llega a la rama `main`
+se publica solo en uno o dos minutos (pestaña **Actions** para ver el progreso).
+
+### 1. Pedírselo a Claude (lo más cómodo)
+En el proyecto, escribe qué quieres cambiar y adjunta textos, fotos o PDFs
+(por ejemplo: "añade a Marta Pérez como doctoranda, esta es su foto y su bio").
+Claude edita los archivos y los sube al repositorio.
+
+### 2. Desde la web de GitHub (sin instalar nada)
+- **Cambiar un texto:** abre el archivo `.qmd` de la página (por ejemplo
+  `people.qmd`), pulsa el lápiz (Edit), cambia el texto y pulsa
+  "Commit changes".
+- **Subir una foto:** entra en la carpeta `assets/img/` (o `assets/img/people/`),
+  pulsa "Add file" > "Upload files", arrastra la foto y "Commit changes".
+  Luego, en el `.qmd`, sustituye el hueco gris por la foto (ver más abajo).
+- **Añadir una persona, un proyecto o una noticia:** copia un bloque que ya
+  exista en el `.qmd` y cambia los datos.
+
+### 3. Desde tu ordenador (RStudio, VS Code o Positron)
+Clona el repositorio, edita los `.qmd`, comprueba con `quarto preview` y haz
+commit + push a `main`.
+
+### Recomendaciones
+- Nombres de archivo sin espacios ni tildes: `marta-perez.jpg`.
+- Fotos en JPG y de tamaño razonable (menos de 1 MB; unos 1600 px de ancho
+  para fotos grandes, 600 px para retratos).
+- Si algo se rompe, en Actions aparece en rojo; el último cambio se puede
+  deshacer desde el historial del archivo (History).
+
 ## Contenido pendiente
 
 Todo lo que falta aparece en gris, en cursiva y entre corchetes (bloques `::: {.todo}` en los `.qmd`).
