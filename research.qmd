@@ -1,0 +1,52 @@
+---
+title: "Research"
+---
+
+::: {.todo}
+A short paragraph introducing the group's research questions as a whole.
+:::
+
+## Research lines
+
+### Research line 1
+
+::: {.img-ph .wide}
+Photo or figure for this line (optional).
+:::
+
+::: {.todo}
+One or two paragraphs: the question, why it matters, how we approach it. Link to key papers or projects where useful.
+:::
+
+### Research line 2
+
+::: {.todo}
+One or two paragraphs.
+:::
+
+### Research line 3
+
+::: {.todo}
+One or two paragraphs.
+:::
+
+## Projects
+
+<ul class="entries">
+<li>
+**Project acronym, full title**<br>
+<span class="meta">Funder · reference · start–end years · role of the group (PI / partner)</span>
+
+::: {.todo}
+One sentence on the project. Repeat this block for each project.
+:::
+</li>
+</ul>
+
+## Publications
+
+::: {.todo}
+Choose one: (a) a link to Google Scholar / ORCID only, or (b) a list of selected publications here. If (b), send the references (or a BibTeX file) and we will format them.
+:::
+
+Full list on [Google Scholar](#) and [ORCID](#).

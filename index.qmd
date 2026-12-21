@@ -1,0 +1,90 @@
+---
+pagetitle: "FLECO Lab · Fire and Landscape Ecology Lab"
+page-layout: full
+---
+
+<!-- Banner photo: save a wide landscape photo as assets/img/banner.jpg -->
+::: {.banner .column-screen style="background-image: url('assets/img/banner.jpg')"}
+::: {.inner}
+<p class="banner-title" role="heading" aria-level="1">Fire and Landscape Ecology Lab</p>
+
+<p class="tagline"><span>Fire ecology</span><span>Landscape ecology</span><span>Universitat de Lleida</span></p>
+:::
+:::
+
+::: {.band .white .column-screen}
+::: {.inner}
+::: {.intro}
+::: {}
+The Fire and Landscape Ecology Lab (FLECO) is a research group at the [Universitat de Lleida](https://www.udl.cat/).
+
+::: {.todo}
+Three or four sentences on what the group studies, where, and how (field work, remote sensing, modelling, work with managers...).
+:::
+:::
+
+::: {.round-photo}
+::: {.img-ph}
+Square photo from the field
+:::
+:::
+:::
+:::
+:::
+
+<!-- Section header photo: assets/img/research.jpg -->
+::: {.banner .section-head .column-screen style="background-image: url('assets/img/research.jpg')"}
+## Current research
+:::
+
+::: {.band .column-screen}
+::: {.inner}
+::: {.cards}
+::: {.card-item}
+::: {.img-ph}
+Photo
+:::
+### Research line or project 1
+::: {.todo}
+One sentence.
+:::
+:::
+
+::: {.card-item}
+::: {.img-ph}
+Photo
+:::
+### Research line or project 2
+::: {.todo}
+One sentence.
+:::
+:::
+
+::: {.card-item}
+::: {.img-ph}
+Photo
+:::
+### Research line or project 3
+::: {.todo}
+One sentence.
+:::
+:::
+:::
+:::
+:::
+
+::: {.band .sand .column-screen}
+::: {.inner .contact-home}
+## Contact {.section}
+
+::: {.todo}
+Email of the group or PI
+:::
+
+::: {.todo}
+Department, building, campus, Universitat de Lleida, postal address
+:::
+
+[Lab member contact info](people.qmd) · [More contact details](contact.qmd)
+:::
+:::

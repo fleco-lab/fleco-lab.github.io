@@ -1,0 +1,27 @@
+---
+title: "Teaching"
+---
+
+::: {.todo}
+One or two sentences on the group's teaching (degrees, subjects, languages of instruction).
+:::
+
+## Courses
+
+| Course | Degree | Semester | Language |
+|---|---|---|---|
+| *Course name* | *Degree, Universitat de Lleida* | *Fall / Spring* | *English / Catalan / Spanish* |
+
+: {tbl-colwidths="[40,35,12,13]"}
+
+## Supervision
+
+::: {.todo}
+Optional: PhD, MSc and BSc theses supervised or in progress, and an invitation for students interested in a thesis with the group.
+:::
+
+## Teaching materials
+
+::: {.todo}
+Optional: links to course materials, tutorials or open notebooks (they can also live in Repos).
+:::

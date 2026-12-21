@@ -1,0 +1,39 @@
+---
+title: "Outreach & media"
+---
+
+::: {.todo}
+One sentence on why the group does outreach (optional).
+:::
+
+## In the media
+
+<ul class="entries">
+<li>
+[Headline of the article or programme](#)<br>
+<span class="meta">Outlet · date · language</span>
+</li>
+</ul>
+
+::: {.todo}
+Press articles, radio, TV, podcasts. For each one: title, link, outlet and date. Newest first.
+:::
+
+## Talks and activities
+
+<ul class="entries">
+<li>
+**Title of the talk or activity**<br>
+<span class="meta">Event, place · date</span>
+</li>
+</ul>
+
+::: {.todo}
+Public talks, school visits, field days, workshops with managers, etc.
+:::
+
+## Social media
+
+::: {.todo}
+Links to the group's accounts (Instagram, Bluesky, etc.), if any.
+:::

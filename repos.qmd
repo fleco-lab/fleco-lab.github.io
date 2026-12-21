@@ -1,0 +1,30 @@
+---
+title: "Repos"
+subtitle: "Code, data and tools"
+---
+
+We share the code and data behind our work whenever we can.
+
+::: {.todo}
+Link to the group's GitHub account or organisation, and add one entry per repository below.
+:::
+
+## Software and code
+
+<ul class="entries">
+<li>
+[**repository-name**](https://github.com/)<br>
+<span class="meta">R / Python · licence</span><br>
+One line on what it does and which paper it supports.
+</li>
+</ul>
+
+## Data
+
+<ul class="entries">
+<li>
+[**Dataset title**](#)<br>
+<span class="meta">Repository (Zenodo, Dryad, ...) · DOI · year</span><br>
+One line on what the dataset contains.
+</li>
+</ul>

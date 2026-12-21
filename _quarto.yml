@@ -1,0 +1,62 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - "*.qmd"
+  # Files copied as they are into the published site.
+  # When the domain is known, write it in CNAME and add "CNAME" to this list.
+  resources:
+    - favicon.ico
+    - fleco-favicon.svg
+    - apple-touch-icon.png
+    - icon-192.png
+    - icon-512.png
+    - .nojekyll
+
+website:
+  title: "FLECO Lab"
+  description: "Fire and Landscape Ecology Lab, Universitat de Lleida"
+  # When the custom domain is ready, put it here (e.g. https://www.flecolab.org)
+  site-url: "https://fleco-lab.github.io"
+  favicon: fleco-favicon.svg
+  image: assets/logo/fleco-social.png
+  open-graph: true
+  page-navigation: false
+  back-to-top-navigation: false
+  navbar:
+    logo: assets/logo/fleco-horizontal-color.svg
+    logo-alt: "FLECO Lab, Fire and Landscape Ecology Lab"
+    title: false
+    collapse-below: lg
+    right:
+      - text: Home
+        href: index.qmd
+      - text: Research
+        href: research.qmd
+      - text: People
+        href: people.qmd
+      - text: Teaching
+        href: teaching.qmd
+      - text: Outreach & media
+        href: outreach.qmd
+      - text: Repos
+        href: repos.qmd
+      - text: Contact
+        href: contact.qmd
+  page-footer:
+    background: "#F2EBDC"
+    border: false
+    center: |
+      © 2026 FLECO Lab · Fire and Landscape Ecology Lab · Universitat de Lleida
+
+format:
+  html:
+    theme: [cosmo, assets/fleco.scss]
+    toc: false
+    page-layout: article
+    smooth-scroll: true
+    link-external-newwindow: true
+    include-in-header:
+      text: |
+        <link rel="icon" href="/favicon.ico" sizes="any">
+        <link rel="apple-touch-icon" href="/apple-touch-icon.png">

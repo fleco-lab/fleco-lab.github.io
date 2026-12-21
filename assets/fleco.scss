@@ -1,0 +1,197 @@
+/*-- scss:defaults --*/
+
+// FLECO Lab palette (see logo kit: paleta/fleco-paleta.css)
+$fleco-sand:       #F2EBDC;
+$fleco-ink:        #26322A;
+$fleco-green-900:  #2F4A36;
+$fleco-green-700:  #55704A;
+$fleco-green-400:  #8EA47A;
+$fleco-green-200:  #C9D2B3;
+$fleco-rust:       #9A4A2A;
+$fleco-terracotta: #C4703F;
+$fleco-ochre:      #DCA46C;
+$fleco-grey:       #6B6F6C;
+$fleco-line:       #E3E5E2;
+
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans:wght@300;400;600;700&family=Roboto:ital,wght@0,300;0,400;0,500;1,400&display=swap');
+
+$font-family-sans-serif: "Roboto", system-ui, -apple-system, "Segoe UI", sans-serif;
+$headings-font-family:   "Noto Sans", "Roboto", sans-serif;
+$headings-font-weight:   400;
+$font-size-root:         17px;
+$line-height-base:       1.65;
+
+$body-bg:          #FAF8F3;
+$body-color:       rgba(0, 0, 0, 0.8);
+$headings-color:   $fleco-green-900;
+$link-color:       $fleco-rust;
+$link-hover-color: $fleco-green-900;
+$link-decoration:  none;
+$primary:          $fleco-green-900;
+$secondary:        $fleco-grey;
+
+$navbar-bg: #FFFFFF;
+$navbar-fg: $fleco-green-900;
+$navbar-hl: $fleco-rust;
+
+$footer-bg: $fleco-sand;
+$footer-fg: $fleco-grey;
+
+$border-color: $fleco-line;
+
+/*-- scss:rules --*/
+
+body { -webkit-font-smoothing: antialiased; }
+
+a:hover { text-decoration: underline; text-underline-offset: 0.15em; }
+
+h1, h2, h3, h4 { letter-spacing: 0; }
+h1.title { font-size: 2.6rem; font-weight: 400; margin-bottom: 0.3rem; }
+h2 { font-size: 1.75rem; font-weight: 400; margin-top: 2.6rem; border-bottom: none; padding-bottom: 0; }
+h3 { font-size: 1.2rem; font-weight: 600; margin-top: 1.6rem; }
+
+code { color: $fleco-rust; background: transparent; }
+
+// ---------- Navbar (dark green, white logo) ----------
+.navbar { padding-top: 0.35rem; padding-bottom: 0.35rem; box-shadow: none; border-bottom: 3px solid $fleco-terracotta; }
+.navbar .navbar-brand .navbar-logo { max-height: 66px; height: 66px; min-height: 0; object-fit: contain; }
+.navbar .nav-link { font-family: "Noto Sans", sans-serif; font-size: 0.95rem; }
+.navbar .nav-link.active { color: $fleco-rust !important; }
+
+// ---------- Footer ----------
+.nav-footer { font-size: 0.82rem; }
+.nav-footer-center { max-width: none; flex: 1 1 auto; }
+.nav-footer { color: $fleco-green-900; }
+.nav-footer a { color: $fleco-rust; text-decoration: underline; }
+
+// ---------- Home (page-layout: full) ----------
+main.content:has(.banner) { margin-top: 0; padding-top: 0; margin-bottom: 0; }
+body:has(.banner) #quarto-content { margin-bottom: 0; }
+body:has(.banner) .nav-footer { margin-top: 0; }
+.banner .anchorjs-link, .section-head .anchorjs-link, .band .anchorjs-link { display: none; }
+
+// Photo banner. Shows the photo given in style="background-image: ..."; dark green until there is one.
+.banner {
+  background-color: $fleco-green-900;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  color: #fff;
+}
+.banner::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.18); }
+.banner > * { position: relative; }
+.banner .inner { max-width: 1100px; margin: 0 auto; padding: 5.5rem 1.25rem 4.5rem; }
+.banner .banner-title { font-family: "Noto Sans", sans-serif; line-height: 1.15; color: #fff; font-size: 3rem; font-weight: 400; margin: 0 0 .4rem; }
+.banner .tagline { font-family: "Noto Sans", sans-serif; font-size: 1.2rem; margin: 0; }
+.banner .tagline span + span::before { content: "|"; margin: 0 .8rem; opacity: .8; }
+
+.band { padding: 3.5rem 0; }
+.band.white { background: #FFFFFF; }
+.band.sand { background: $fleco-sand; }
+.band > .inner { max-width: 1100px; margin: 0 auto; padding: 0 1.25rem; }
+.band h2.section { text-align: center; margin: 0 0 2.2rem; font-size: 2.4rem; }
+.band h2.section::after { content: ""; display: block; width: 56px; height: 3px; background: $fleco-terracotta; margin: .9rem auto 0; }
+
+// Intro: text + round photo
+.intro { display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr); gap: 3rem; align-items: center; max-width: 960px; margin: 0 auto; font-size: 1.05rem; }
+@media (max-width: 760px) { .intro { grid-template-columns: 1fr; } }
+.round-photo img, .round-photo .img-ph { width: 100%; max-width: 300px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; margin: 0 auto; display: flex; }
+
+// Section heading over a photo strip
+.section-head { padding: 3.2rem 1.25rem; text-align: center; background-color: $fleco-green-700; }
+.section-head h2::after { content: ""; display: block; width: 56px; height: 3px; background: $fleco-terracotta; margin: .9rem auto 0; }
+.section-head h2 { color: #fff; margin: 0; font-size: 2.4rem; }
+
+// Cards (research lines / projects)
+.cards { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 2rem 1.75rem; }
+@media (max-width: 900px) { .cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .cards { grid-template-columns: 1fr; } }
+.card-item { background: #fff; border-radius: 4px; box-shadow: 0 1px 4px rgba(47,74,54,.18); overflow: hidden; border-bottom: 3px solid $fleco-ochre; }
+.card-item .img-ph, .card-item img { width: 100%; aspect-ratio: 16 / 10; object-fit: cover; border-radius: 0; display: flex; }
+.card-item h3 { font-family: "Noto Sans", sans-serif; font-size: 1.1rem; font-weight: 600; color: $fleco-green-900; margin: 1rem 1.1rem .4rem; }
+.card-item p, .card-item .todo { font-size: 0.9rem; color: rgba(0,0,0,.6); margin: 0 1.1rem 1.1rem; }
+
+.band > .inner.contact-home { max-width: 760px; }
+.card-item .todo p { margin: 0; }
+.contact-home p { margin-bottom: 0.5rem; }
+
+// ---------- People ----------
+main:has(.people) h1.title, main:has(.people) h2 { text-align: center; }
+main:has(.people) .quarto-title { text-align: center; }
+.people {
+  display: flex; flex-wrap: wrap; justify-content: center;
+  gap: 2.2rem 1.5rem; margin: 1.6rem 0 1rem; text-align: center;
+}
+.person { width: 200px; }
+.person img, .person .img-ph {
+  width: 150px; height: 150px; aspect-ratio: 1; border-radius: 50%; object-fit: cover; margin: 0 auto; display: flex;
+}
+.person h3 { font-family: "Noto Sans", sans-serif; font-size: 1.3rem; font-weight: 400; color: $fleco-green-900; text-align: center; margin: 1rem 0 0.25rem; }
+.person .anchorjs-link { display: none; }
+.person .role { color: rgba(0,0,0,.54); font-size: 0.9rem; margin-bottom: 0.35rem; }
+.person .links { font-size: 0.88rem; }
+.person p { margin-bottom: 0.25rem; }
+
+// ---------- Lists (projects, courses, media, repos) ----------
+.entries { list-style: none; padding-left: 0; margin: 1rem 0 2rem; }
+.entries > li { padding: 0.95rem 0; border-bottom: 1px solid $fleco-line; }
+.entries .meta { color: $fleco-grey; font-size: 0.9rem; }
+
+table { font-size: 0.95rem; }
+
+// ---------- Placeholders ----------
+// Missing text: ::: {.todo} ... :::  (grey italic, in square brackets)
+.todo { color: #8A8F8B; font-style: italic; }
+.todo p::before { content: "["; }
+.todo p::after { content: "]"; }
+// Missing images: ::: {.img-ph} ... :::  (plain grey block)
+.img-ph {
+  display: flex; align-items: center; justify-content: center; text-align: center;
+  padding: 0.8rem; background: $fleco-green-200; color: $fleco-green-700; font-size: 0.82rem;
+  aspect-ratio: 3 / 2; border-radius: 4px;
+}
+.img-ph.wide { aspect-ratio: 21 / 9; }
+
+// ---------- Contact page ----------
+.contact-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2.5rem; }
+@media (max-width: 700px) { .contact-grid { grid-template-columns: 1fr; } }
+address { font-style: normal; line-height: 1.7; }
+
+@media (max-width: 600px) {
+  .banner .banner-title { font-size: 2.1rem; }
+  .banner .inner { padding: 3.5rem 1.25rem 3rem; }
+  .band h2.section, .section-head h2 { font-size: 1.8rem; }
+}
+body:has(.banner) #quarto-content { grid-template-rows: [content-top] auto [content-bottom] 0 [page-bottom]; }
+main.content:has(.banner) { padding-top: 0; }
+body:has(.banner) #title-block-header { display: none; }
+main.content:has(.banner) > .banner:first-of-type { margin-top: 0; }
+main:has(.people) .anchorjs-link { display: none; }
+body:has(.banner) main#quarto-document-content { padding-top: 0 !important; margin-top: 0 !important; }
+
+// ---------- People (list: photo left, text right) ----------
+.member {
+  display: grid;
+  grid-template-columns: 170px minmax(0, 1fr);
+  gap: 1.8rem;
+  align-items: start;
+  padding: 1.6rem 0;
+  border-bottom: 1px solid $fleco-green-200;
+}
+h2 + .member { padding-top: 0.6rem; }
+.member > .img-ph, .member > p > img, .member img {
+  width: 170px; aspect-ratio: 1; object-fit: cover; border-radius: 4px;
+}
+.member h3 { font-family: "Noto Sans", sans-serif; font-size: 1.35rem; font-weight: 600; color: $fleco-green-900; margin: 0 0 0.6rem; }
+.member h3 .anchorjs-link { display: none; }
+.member .role { font-size: 0.92rem; font-weight: 500; color: $fleco-rust; margin: 0 0 0.15rem; }
+.member .links { font-size: 0.92rem; margin: 0.6rem 0 0; }
+.member .todo p { margin-bottom: 0; }
+main h2 { padding-bottom: 0.5rem; border-bottom: 3px solid $fleco-terracotta; display: inline-block; }
+@media (max-width: 600px) {
+  .member { grid-template-columns: 96px minmax(0, 1fr); gap: 1rem; }
+  .member > .img-ph, .member img { width: 96px; }
+}
+table.alumni td, table.alumni th { padding: 0.5rem 0.75rem 0.5rem 0; }
+.band h2, .section-head h2, .banner h2 { border-bottom: none; display: block; padding-bottom: 0; }
+.img-ph.wide { margin-bottom: 1.5rem; }

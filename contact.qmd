@@ -1,0 +1,41 @@
+---
+title: "Contact"
+---
+
+::: {.contact-grid}
+::: {}
+## Address
+
+<address>
+FLECO Lab · Fire and Landscape Ecology Lab<br>
+*Department*<br>
+*Building, campus*<br>
+Universitat de Lleida<br>
+*Street, postcode* Lleida
+</address>
+
+::: {.todo}
+Department, building and full postal address.
+:::
+:::
+
+::: {}
+## Email
+
+[name@udl.cat](mailto:name@udl.cat)
+
+::: {.todo}
+Group or PI email. If there is a group address, use that.
+:::
+
+## Elsewhere
+
+[GitHub](#) · [Google Scholar](#) · [ORCID](#)
+:::
+:::
+
+## Prospective students and postdocs
+
+::: {.todo}
+A sentence on what to include when writing to the group (CV, interests, funding calls you plan to apply to).
+:::

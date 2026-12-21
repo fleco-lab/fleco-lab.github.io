@@ -1,0 +1,83 @@
+---
+title: "People"
+---
+
+::: {.img-ph .wide}
+Group photo (optional): assets/img/people/group.jpg
+:::
+
+## Principal investigator
+
+::: {.member}
+::: {.img-ph}
+Photo
+:::
+::: {}
+<p class="role">Principal investigator</p>
+### Name Surname
+::: {.todo}
+Short bio, two to four sentences: background, current position and research interests.
+:::
+<p class="links">[Email](#) · [Google Scholar](#) · [ORCID](#) · [GitHub](#)</p>
+:::
+:::
+
+## Postdoctoral researchers
+
+::: {.member}
+::: {.img-ph}
+Photo
+:::
+::: {}
+<p class="role">Postdoctoral researcher</p>
+### Name Surname
+::: {.todo}
+Short bio, one to three sentences.
+:::
+<p class="links">[Email](#) · [Google Scholar](#)</p>
+:::
+:::
+
+## PhD students
+
+::: {.member}
+::: {.img-ph}
+Photo
+:::
+::: {}
+<p class="role">PhD student</p>
+### Name Surname
+::: {.todo}
+Short bio and thesis topic, one to three sentences.
+:::
+<p class="links">[Email](#)</p>
+:::
+:::
+
+## Research staff
+
+::: {.member}
+::: {.img-ph}
+Photo
+:::
+::: {}
+<p class="role">Research technician</p>
+### Name Surname
+::: {.todo}
+One or two sentences on their work in the group.
+:::
+<p class="links">[Email](#)</p>
+:::
+:::
+
+::: {.todo}
+To add a person, copy one of the blocks above (from `::: {.member}` to its closing `:::`). Photos: square or vertical, at least 400 px wide.
+:::
+
+## Former members
+
+| Name | Role | Years |
+|---|---|---|
+| *Name Surname* | *PhD student* | *20XX–20XX* |
+
+: {.alumni tbl-colwidths="[45,35,20]"}
