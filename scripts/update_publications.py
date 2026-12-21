@@ -15,6 +15,8 @@ HIGHLIGHT = "Andrea Duane"
 KEEP_TYPES = {"article", "review", "letter", "book-chapter", "conference-abstract"}
 EXCLUDE = set()
 MAX_AUTHORS = 8
+# Fixes for author names that are wrong in OpenAlex: {"as in OpenAlex": "correct"}
+NAME_FIXES = {"M. Bachfisher": "Mercedes Bachfischer"}
 
 url = (f"https://api.openalex.org/works?filter=author.orcid:{ORCID}"
        "&per_page=200&sort=publication_year:desc")
@@ -22,7 +24,7 @@ with urllib.request.urlopen(url) as r:
     works = json.load(r)["results"]
 
 def authors(w):
-    names = [a["author"]["display_name"] for a in w["authorships"]]
+    names = [NAME_FIXES.get(n, n) for n in (a["author"]["display_name"] for a in w["authorships"])]
     if len(names) > MAX_AUTHORS:
         i = names.index(HIGHLIGHT) if HIGHLIGHT in names else -1
         short = names[:3]

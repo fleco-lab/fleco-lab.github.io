@@ -12,7 +12,7 @@
 ### 2024
 
 - Albert Alvarez, Judit Lecina‐Diaz, Enric Batllori, **Andrea Duane**, Lluís Brotons, Javier Retana (2024). Spatiotemporal patterns and drivers of extreme fire severity in Spain for the period 1985–2018. *Agricultural and Forest Meteorology*. [doi:10.1016/j.agrformet.2024.110185](https://doi.org/10.1016/j.agrformet.2024.110185)
-- **Andrea Duane**, Marc Castellnou, M. Bachfisher, Lluís Brotons (2024). Fire Rate of Spread and Growth Rate in a Set of 30 Global Wildfires: New Evidence of Extreme Fire Behavior. *Journal of Environmental Informatics*. [doi:10.3808/jei.202400526](https://doi.org/10.3808/jei.202400526)
+- **Andrea Duane**, Marc Castellnou, Mercedes Bachfischer, Lluís Brotons (2024). Fire Rate of Spread and Growth Rate in a Set of 30 Global Wildfires: New Evidence of Extreme Fire Behavior. *Journal of Environmental Informatics*. [doi:10.3808/jei.202400526](https://doi.org/10.3808/jei.202400526)
 
 ### 2023
 
