@@ -33,6 +33,8 @@ website:
         href: index.qmd
       - text: Research
         href: research.qmd
+      - text: Projects
+        href: projects.qmd
       - text: People
         href: people.qmd
       - text: Teaching

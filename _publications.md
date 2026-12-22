@@ -20,10 +20,8 @@
 
 ### 2022
 
-- **Andrea Duane**, Antoni Trasobares, Elena Górriz‐Mifsud, Laia Casafont, Sara Maltoni (2022). The FIRE-RES Project: Innovative Technologies and Socio-Ecological–Economic Solutions for FIRE RESilient Territories in Europe. *International Conference on Fire Behavior and Risk*. [doi:10.3390/environsciproc2022017100](https://doi.org/10.3390/environsciproc2022017100)
 - Grant D. Linley, Chris James Jolly, Tim S. Doherty, …, **Andrea Duane**, et al. (2022). What do you mean, ‘megafire’? *Global Ecology and Biogeography*. [doi:10.1111/geb.13499](https://doi.org/10.1111/geb.13499)
 - Felipe de la Barra, Audrey Alignier, Sonia Reyes‐Paecke, **Andrea Duane**, Marcelo D. Miranda (2022). Selecting Graph Metrics with Ecological Significance for Deepening Landscape Characterization: Review and Applications. *Land*. [doi:10.3390/land11030338](https://doi.org/10.3390/land11030338)
-- **Andrea Duane**, Mercedes Bachfischer, Lluís Brotons, Marc Castellnou (2022). Wildfire rate of spread according to fire isochrones and wind direction in four of the 2019-2020 Black Summer Fires in Australia. *Imprensa da Universidade de Coimbra eBooks*. [doi:10.14195/978-989-26-2298-9_208](https://doi.org/10.14195/978-989-26-2298-9_208)
 
 ### 2021
 

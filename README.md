@@ -6,7 +6,8 @@
 |---|---|
 | `_quarto.yml` | Configuración: menú, pie de página, dominio, favicon. |
 | `index.qmd` | Home |
-| `research.qmd` | Research (líneas, proyectos, publicaciones) |
+| `research.qmd` | Research (líneas de investigación y publicaciones) |
+| `projects.qmd` | Projects (en curso, pasados y colaborativos) |
 | `people.qmd` | People |
 | `teaching.qmd` | Teaching |
 | `outreach.qmd` | Outreach & media |

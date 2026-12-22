@@ -12,7 +12,7 @@ import urllib.request
 
 ORCID = "0000-0001-7687-4546"
 HIGHLIGHT = "Andrea Duane"
-KEEP_TYPES = {"article", "review", "letter", "book-chapter", "conference-abstract"}
+KEEP_TYPES = {"article", "review", "letter"}  # peer-reviewed journal papers only
 EXCLUDE = set()
 MAX_AUTHORS = 8
 # Fixes for author names that are wrong in OpenAlex: {"as in OpenAlex": "correct"}
@@ -35,10 +35,12 @@ def authors(w):
 
 out, year, seen = [], None, set()
 for w in works:
-    src = ((w.get("primary_location") or {}).get("source") or {}).get("display_name")
+    source = (w.get("primary_location") or {}).get("source") or {}
+    src = source.get("display_name")
     doi = w.get("doi")
     title = (w.get("title") or "").strip()
     if (w["type"] not in KEEP_TYPES or not doi or not src or "Zenodo" in src
+            or source.get("type") != "journal"
             or doi in EXCLUDE or title.lower() in seen):
         continue
     seen.add(title.lower())
