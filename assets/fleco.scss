@@ -253,3 +253,11 @@ table.alumni td, table.alumni th { padding: 0.5rem 0.75rem 0.5rem 0; }
 .video .vthumb { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; background: $fleco-green-900; border-radius: 4px; margin-bottom: 0.5rem; text-decoration: none; }
 .video .vthumb-text { color: #fff; font-family: "Noto Sans", sans-serif; font-size: 1.3rem; }
 .video .todo p { margin: 0; font-size: 0.86rem; }
+
+// ---------- Media list (outreach) ----------
+.media-list { list-style: none; padding-left: 0; margin: 1rem 0 2.5rem; }
+.media-list li { display: grid; grid-template-columns: 40px minmax(0, 1fr); gap: 1rem; align-items: start; padding: 0.85rem 0; border-bottom: 1px solid $fleco-line; }
+.media-list .outlet-logo { width: 40px; height: 40px; border-radius: 6px; object-fit: contain; background: #fff; border: 1px solid $fleco-line; display: block; }
+.media-list .outlet-none { background: transparent; border: none; }
+.media-list a { font-weight: 500; }
+.media-list .meta { font-size: 0.86rem; color: $fleco-grey; }
