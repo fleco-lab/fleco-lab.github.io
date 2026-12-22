@@ -14,7 +14,7 @@ One sentence on why the group does outreach (optional).
 
 [Comunitats que s'organitzen davant dels grans incendis (III Congrés “Sentit Comunal”)](https://www.youtube.com/watch?v=3Bv7cZxMklc){.vtitle}
 
-[Published by Fundació Emprius · YouTube · Catalan]{.meta}
+[Published by Fundació Emprius · YouTube · Catalan · 10 December 2026]{.meta}
 :::
 
 ::: {.video}
@@ -22,7 +22,7 @@ One sentence on why the group does outreach (optional).
 
 [A framework for reconstructing pre-Euroamerican fire regimes in California](https://www.youtube.com/watch?v=I_zM4rZCksE&t=3197s){.vtitle}
 
-[Published by California Fire Science Consortium · YouTube · English]{.meta}
+[Published by California Fire Science Consortium · YouTube · English · 22 January 2026]{.meta}
 :::
 
 ::: {.video}
@@ -52,13 +52,9 @@ One sentence on why the group does outreach (optional).
 ::: {.video}
 [[Canal Parlament]{.vthumb-text}](https://www.parlament.cat/ext/f?p=700:15:0:::15:P15_ID_VIDEO,P15_ID_AGRUPACIO:14627002,17489){.vthumb}
 
-[Parliament of Catalonia video](https://www.parlament.cat/ext/f?p=700:15:0:::15:P15_ID_VIDEO,P15_ID_AGRUPACIO:14627002,17489){.vtitle}
+[Wildfire session at the Parliament of Catalonia: presentation to the Study Committee on Forest Fire Prevention and Management](https://www.parlament.cat/ext/f?p=700:15:0:::15:P15_ID_VIDEO,P15_ID_AGRUPACIO:14627002,17489){.vtitle}
 
-[Published by Parlament de Catalunya · Canal Parlament]{.meta}
-
-::: {.todo}
-Title and date of the session.
-:::
+[Published by Parlament de Catalunya · Canal Parlament · 25 July 2023]{.meta}
 :::
 :::
 
