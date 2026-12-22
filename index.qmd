@@ -110,7 +110,6 @@ Department, building, campus, Universitat de Lleida, postal address
 
 [Lab member contact info](people.qmd) · [More contact details](contact.qmd)
 
-<!-- TODO: replace # with the group's Instagram URL, e.g. https://www.instagram.com/fleco.lab/ -->
-Follow us on [Instagram](#).
+Follow us on Instagram: [\@fleco_lab](https://www.instagram.com/fleco_lab/).
 :::
 :::
