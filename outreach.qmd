@@ -121,22 +121,3 @@ One sentence on why the group does outreach (optional).
 <li><img src="assets/img/media/outlets/directa.png" alt="Directa logo" class="outlet-logo"><div>[La lluita contra la crisi climàtica és una lluita per la justícia social](https://directa.cat/la-lluita-contra-la-crisi-climatica-es-una-lluita-per-la-justicia-social/)<br><span class="meta">Andrea Duane · Directa · Catalan · 7 January 2020</span></div></li>
 <li><img src="assets/img/media/outlets/directa.png" alt="Directa logo" class="outlet-logo"><div>[Convivint amb el foc](https://directa.cat/convivint-amb-el-foc/)<br><span class="meta">Andrea Duane · Directa · Catalan · 4 July 2019</span></div></li>
 </ul>
-
-## Talks and activities
-
-<ul class="entries">
-<li>
-**Title of the talk or activity**<br>
-<span class="meta">Event, place · date</span>
-</li>
-</ul>
-
-::: {.todo}
-Public talks, school visits, field days, workshops with managers, etc.
-:::
-
-## Social media
-
-::: {.todo}
-Links to the group's accounts (Instagram, Bluesky, etc.), if any.
-:::
