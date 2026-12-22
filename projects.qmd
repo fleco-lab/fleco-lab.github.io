@@ -229,11 +229,13 @@ FIREfficient, coordinated by CTFC, built a platform to share lessons learned on 
 :::
 
 ::: {.video}
-[[Val d'Aran]{.vthumb-text}](https://tauler.seu-e.cat/detall?idEns=8103980001&idEdicte=354679){.vthumb}
+[![](assets/img/projects/collab/aran-fire-plan.jpg){fig-alt="Firefighter during a prescribed burn in a mountain shrubland in the Val d'Aran"}](https://tauler.seu-e.cat/detall?idEns=8103980001&idEdicte=354679)
 
 [Plan Estrategic de Gestion Sostenibla deth Regim de Huec ena Val d'Aran](https://tauler.seu-e.cat/detall?idEns=8103980001&idEdicte=354679){.vtitle}
 
 [Val d'Aran · public notice, 2022]{.meta}
+
+[Photo: Conselh Generau d'Aran]{.credit}
 :::
 
 :::
