@@ -75,6 +75,18 @@ One sentence.
 
 ::: {.band .white .column-screen}
 ::: {.inner .partners}
+## Funding {.section}
+
+FLECO Lab is funded by the Serra Húnter Senior Programme of the Generalitat de Catalunya.
+
+::: {.partner-logos .light}
+[![](assets/img/partners/serra-hunter-senior.png){fig-alt="Serra Húnter Senior logo"}](https://web.gencat.cat/ca/generalitat/com-ens-organitzem/departaments/recerca-universitats/pla-serra-hunter/psh-senior)
+:::
+:::
+:::
+
+::: {.band .column-screen}
+::: {.inner .partners}
 ## Collaborating institutions {.section}
 
 FLECO Lab collaborates with the Forest Science and Technology Centre of Catalonia (CTFC) and the University of California, Davis.
