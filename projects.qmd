@@ -213,9 +213,9 @@ FIREfficient, coordinated by CTFC, built a platform to share lessons learned on 
 :::
 
 ::: {.video}
-[[Ecologistas en Acción]{.vthumb-text}](https://www.ecologistasenaccion.org/wp-content/uploads/2026/06/Por_un_ecologismo_del_fuego_2026.pdf){.vthumb}
+[![](assets/img/projects/collab/ecologismo-fuego.jpg){fig-alt="Cover: a hand holding a branch with flame-shaped leaves"}](https://www.ecologistasenaccion.org/wp-content/uploads/2026/06/Por_un_ecologismo_del_fuego_2026.pdf)
 
-[Por un ecologismo del fuego](https://www.ecologistasenaccion.org/wp-content/uploads/2026/06/Por_un_ecologismo_del_fuego_2026.pdf){.vtitle}
+[Por un ecologismo del fuego: aportaciones al debate sobre incendios forestales desde el Área de Agroecología](https://www.ecologistasenaccion.org/wp-content/uploads/2026/06/Por_un_ecologismo_del_fuego_2026.pdf){.vtitle}
 
 [Ecologistas en Acción · 2026]{.meta}
 :::
