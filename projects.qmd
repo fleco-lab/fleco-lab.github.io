@@ -197,11 +197,13 @@ FIREfficient, coordinated by CTFC, built a platform to share lessons learned on 
 
 ::: {.collab}
 ::: {.video}
-[[Kilian Jornet Foundation]{.vthumb-text}](https://www.kilianjornetfoundation.org/ca/project/states-of-elevation/resiliencia/){.vthumb}
+[![](assets/img/projects/collab/kjf-states-of-elevation.jpg){fig-alt="Runner on a rocky mountain summit at dusk"}](https://www.kilianjornetfoundation.org/ca/project/states-of-elevation/resiliencia/)
 
 [States of Elevation: Resiliència](https://www.kilianjornetfoundation.org/ca/project/states-of-elevation/resiliencia/){.vtitle}
 
 [Kilian Jornet Foundation]{.meta}
+
+[Photo: Kilian Jornet Foundation]{.credit}
 :::
 
 ::: {.video}
