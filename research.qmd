@@ -64,6 +64,19 @@ Shrublands cover 28% of California but have received far less field biomass samp
 :::
 :::
 
+::: {.project}
+::: {.project-img}
+![](assets/img/projects/resfire.jpg){fig-alt="Wildfire smoke over a forested hillside"}
+:::
+::: {.project-text}
+#### RESFIRE: Assessing the potential of restoring ecological fire regimes as a nature-based solution to extreme wildfires in Mediterranean ecosystems
+
+[Ministerio de Ciencia, Innovación y Universidades · Spain · 2024–2027 · [creaf.cat](https://www.creaf.cat/en/research/research-directory/assessing-potential-restoring-ecological-fire-regimes-nature-based-solution-extreme-wildfires-mediterranean-ecosystems)]{.meta}
+
+RESFIRE asks whether restoring ecological fire regimes, through the strategic reintroduction of controlled fire, can reduce extreme wildfires in Mediterranean landscapes. It examines how land abandonment and fire suppression have shaped current fire regimes, how biodiversity responds to fire (using birds as the main model), and the trade-offs between reducing extreme fires, conserving biodiversity and limiting soil erosion.
+:::
+:::
+
 ### Past projects
 
 ::: {.project}
@@ -83,19 +96,6 @@ Part of California's Wildfire and Forest Resilience Action Plan, this program mo
 
 ::: {.project}
 ::: {.project-img}
-![](assets/img/projects/resfire.jpg){fig-alt="Wildfire smoke over a forested hillside"}
-:::
-::: {.project-text}
-#### RESFIRE: Assessing the potential of restoring ecological fire regimes as a nature-based solution to extreme wildfires in Mediterranean ecosystems
-
-[Ministerio de Ciencia, Innovación y Universidades · Spain · 2024–2026 · [creaf.cat](https://www.creaf.cat/en/research/research-directory/assessing-potential-restoring-ecological-fire-regimes-nature-based-solution-extreme-wildfires-mediterranean-ecosystems)]{.meta}
-
-RESFIRE asks whether restoring ecological fire regimes, through the strategic reintroduction of controlled fire, can reduce extreme wildfires in Mediterranean landscapes. It examines how land abandonment and fire suppression have shaped current fire regimes, how biodiversity responds to fire (using birds as the main model), and the trade-offs between reducing extreme fires, conserving biodiversity and limiting soil erosion.
-:::
-:::
-
-::: {.project}
-::: {.project-img}
 ![](assets/img/projects/baseline-emissions.jpg){fig-alt="Painting of a large wildfire in the Santa Barbara mountains"}
 
 [Image: large wildfire in autumn 1795 in the Santa Barbara mountains, painting by Russell A. Ruiz (1925–1988)]{.credit}
@@ -105,9 +105,7 @@ RESFIRE asks whether restoring ecological fire regimes, through the strategic re
 
 [CAL FIRE · California · 2023–2026]{.meta}
 
-::: {.todo}
-Two or three sentences on the project. The summary in the spreadsheet describes the State Parks monitoring programme, so it has been used there.
-:::
+This project updates and improves datasets, models and tools that support California's forest and wildfire policy and management. It assesses the probable extent of burning before Euro-American settlement across California, by ecosystem and subregion, providing the fire rotation data needed to estimate pre-settlement fire emissions with current emissions models. These estimates are also used to improve statewide maps of Fire Return Interval Departure (FRID), together with alternative base vegetation maps that fill geographic gaps in the current method.
 :::
 :::
 
