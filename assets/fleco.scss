@@ -242,3 +242,14 @@ table.alumni td, table.alumni th { padding: 0.5rem 0.75rem 0.5rem 0; }
 .partners > p { max-width: 680px; margin: 0 auto 2rem; }
 .partner-logos p { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem; margin: 0; }
 .partner-logos img { height: 120px; width: auto; max-width: 100%; border-radius: 4px; }
+
+// ---------- Videos (outreach) ----------
+.videos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2rem 1.75rem; margin: 1rem 0 2.5rem; }
+@media (max-width: 640px) { .videos { grid-template-columns: 1fr; } }
+.video p { margin: 0 0 0.3rem; }
+.video img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 4px; display: block; margin-bottom: 0.5rem; }
+.video .vtitle { font-family: "Noto Sans", sans-serif; font-weight: 600; color: $fleco-green-900; line-height: 1.35; }
+.video .meta { font-size: 0.86rem; color: $fleco-grey; }
+.video .vthumb { display: flex; align-items: center; justify-content: center; aspect-ratio: 16 / 9; background: $fleco-green-900; border-radius: 4px; margin-bottom: 0.5rem; text-decoration: none; }
+.video .vthumb-text { color: #fff; font-family: "Noto Sans", sans-serif; font-size: 1.3rem; }
+.video .todo p { margin: 0; font-size: 0.86rem; }

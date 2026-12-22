@@ -6,6 +6,62 @@ title: "Outreach & media"
 One sentence on why the group does outreach (optional).
 :::
 
+## Videos
+
+::: {.videos}
+::: {.video}
+[![](assets/img/media/yt-3Bv7cZxMklc.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/watch?v=3Bv7cZxMklc)
+
+[Comunitats que s'organitzen davant dels grans incendis (III Congrés “Sentit Comunal”)](https://www.youtube.com/watch?v=3Bv7cZxMklc){.vtitle}
+
+[Published by Fundació Emprius · YouTube · Catalan]{.meta}
+:::
+
+::: {.video}
+[![](assets/img/media/yt-I_zM4rZCksE.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/watch?v=I_zM4rZCksE&t=3197s)
+
+[A framework for reconstructing pre-Euroamerican fire regimes in California](https://www.youtube.com/watch?v=I_zM4rZCksE&t=3197s){.vtitle}
+
+[Published by California Fire Science Consortium · YouTube · English]{.meta}
+:::
+
+::: {.video}
+[![](assets/img/media/yt-9cSxn1zqYn4.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/shorts/9cSxn1zqYn4)
+
+[“Todo pronostica a un empeoramiento de los incendios forestales”](https://www.youtube.com/shorts/9cSxn1zqYn4){.vtitle}
+
+[Published by Agencia SINC · YouTube · Spanish]{.meta}
+:::
+
+::: {.video}
+[![](assets/img/media/yt-Fc6O7qUKDrU.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/watch?v=Fc6O7qUKDrU)
+
+[Revised estimates of historical California burned area and emissions (Andrea Duane and Hugh Safford)](https://www.youtube.com/watch?v=Fc6O7qUKDrU){.vtitle}
+
+[Published by CAL FIRE TV · YouTube · English]{.meta}
+:::
+
+::: {.video}
+[![](assets/img/media/yt-pdZeoE-P5Sc.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/watch?v=pdZeoE-P5Sc&t=1385s)
+
+[Canvi climàtic, incendis i canvis en el paisatge (Lluís Brotons and Andrea Duane)](https://www.youtube.com/watch?v=pdZeoE-P5Sc&t=1385s){.vtitle}
+
+[Published by Bombers de la Generalitat de Catalunya · YouTube · Catalan]{.meta}
+:::
+
+::: {.video}
+[[Canal Parlament]{.vthumb-text}](https://www.parlament.cat/ext/f?p=700:15:0:::15:P15_ID_VIDEO,P15_ID_AGRUPACIO:14627002,17489){.vthumb}
+
+[Parliament of Catalonia video](https://www.parlament.cat/ext/f?p=700:15:0:::15:P15_ID_VIDEO,P15_ID_AGRUPACIO:14627002,17489){.vtitle}
+
+[Published by Parlament de Catalunya · Canal Parlament]{.meta}
+
+::: {.todo}
+Title and date of the session.
+:::
+:::
+:::
+
 ## In the media
 
 <ul class="entries">
