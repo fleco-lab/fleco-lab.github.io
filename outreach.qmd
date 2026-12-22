@@ -18,6 +18,14 @@ One sentence on why the group does outreach (optional).
 :::
 
 ::: {.video}
+[![](assets/img/media/yt-9cSxn1zqYn4.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/shorts/9cSxn1zqYn4)
+
+[“Todo pronostica a un empeoramiento de los incendios forestales”](https://www.youtube.com/shorts/9cSxn1zqYn4){.vtitle}
+
+[Published by Agencia SINC · YouTube · Spanish · 2026]{.meta}
+:::
+
+::: {.video}
 [![](assets/img/media/yt-I_zM4rZCksE.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/watch?v=I_zM4rZCksE&t=3197s)
 
 [A framework for reconstructing pre-Euroamerican fire regimes in California](https://www.youtube.com/watch?v=I_zM4rZCksE&t=3197s){.vtitle}
@@ -26,27 +34,19 @@ One sentence on why the group does outreach (optional).
 :::
 
 ::: {.video}
-[![](assets/img/media/yt-9cSxn1zqYn4.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/shorts/9cSxn1zqYn4)
-
-[“Todo pronostica a un empeoramiento de los incendios forestales”](https://www.youtube.com/shorts/9cSxn1zqYn4){.vtitle}
-
-[Published by Agencia SINC · YouTube · Spanish]{.meta}
-:::
-
-::: {.video}
 [![](assets/img/media/yt-Fc6O7qUKDrU.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/watch?v=Fc6O7qUKDrU)
 
 [Revised estimates of historical California burned area and emissions (Andrea Duane and Hugh Safford)](https://www.youtube.com/watch?v=Fc6O7qUKDrU){.vtitle}
 
-[Published by CAL FIRE TV · YouTube · English]{.meta}
+[Published by CAL FIRE TV · YouTube · English · 20 February 2025]{.meta}
 :::
 
 ::: {.video}
-[![](assets/img/media/yt-pdZeoE-P5Sc.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/watch?v=pdZeoE-P5Sc&t=1385s)
+[![](assets/img/media/yt-iM91cEN4Kuk.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/live/iM91cEN4Kuk?t=527s)
 
-[Canvi climàtic, incendis i canvis en el paisatge (Lluís Brotons and Andrea Duane)](https://www.youtube.com/watch?v=pdZeoE-P5Sc&t=1385s){.vtitle}
+[Las “cicatrices” que dejan los incendios forestales (Noticias 19)](https://www.youtube.com/live/iM91cEN4Kuk?t=527s){.vtitle}
 
-[Published by Bombers de la Generalitat de Catalunya · YouTube · Catalan]{.meta}
+[Published by Univision Sacramento · YouTube · Spanish · 22 November 2024]{.meta}
 :::
 
 ::: {.video}
@@ -56,6 +56,23 @@ One sentence on why the group does outreach (optional).
 
 [Published by Parlament de Catalunya · Canal Parlament · 25 July 2023]{.meta}
 :::
+
+::: {.video}
+[![](assets/img/media/yt-lfnV1sRhpBY.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/watch?v=lfnV1sRhpBY)
+
+[Incendis de 6a generació: els incendis que ens venen (documentary)](https://www.youtube.com/watch?v=lfnV1sRhpBY){.vtitle}
+
+[Published by Bombers de la Generalitat de Catalunya · YouTube · Catalan · 30 September 2020]{.meta}
+:::
+
+::: {.video}
+[![](assets/img/media/yt-pdZeoE-P5Sc.jpg){fig-alt="Video thumbnail"}](https://www.youtube.com/watch?v=pdZeoE-P5Sc&t=1385s)
+
+[Canvi climàtic, incendis i canvis en el paisatge (Lluís Brotons and Andrea Duane)](https://www.youtube.com/watch?v=pdZeoE-P5Sc&t=1385s){.vtitle}
+
+[Published by Bombers de la Generalitat de Catalunya · YouTube · Catalan · 30 November 2018]{.meta}
+:::
+
 :::
 
 ## In the media
