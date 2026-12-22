@@ -10,9 +10,10 @@ title: "People"
 ::: {}
 <p class="role">Principal investigator</p>
 ### Andrea Duane
-::: {.todo}
-Short bio, two to four sentences: background, current position and research interests.
-:::
+Andrea Duane is a fire ecologist and Distinguished Serra Húnter Senior Professor in Fire Ecology and Forest Fire Management at the Universitat de Lleida. She holds a PhD in Terrestrial Ecology from the Universitat Autònoma de Barcelona (2018) and spent three years as a postdoctoral researcher at the University of California, Davis.
+
+Her research reconstructs historical fire regimes, measures how far current fires depart from them, and projects future fire dynamics. She also studies the causes, behavior and impacts of extreme forest fires, and how forest management can reduce fire risk while maintaining ecosystem services. She works closely with firefighting, prevention and natural resource management agencies.
+
 <p class="links">[Email](#) · [ORCID](https://orcid.org/0000-0001-7687-4546) · [GitHub](https://github.com/AndreaDuane)</p>
 :::
 :::
