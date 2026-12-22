@@ -195,6 +195,45 @@ FIREfficient, coordinated by CTFC, built a platform to share lessons learned on 
 
 ## Collaborative projects
 
-::: {.todo}
-Projects in which the lab collaborates: name, partners or lead institution, funder, years and link.
+::: {.collab}
+::: {.video}
+[[Kilian Jornet Foundation]{.vthumb-text}](https://www.kilianjornetfoundation.org/ca/project/states-of-elevation/resiliencia/){.vthumb}
+
+[States of Elevation: Resiliència](https://www.kilianjornetfoundation.org/ca/project/states-of-elevation/resiliencia/){.vtitle}
+
+[Kilian Jornet Foundation]{.meta}
+:::
+
+::: {.video}
+[![](assets/img/projects/collab/observatori-boscos.jpg){fig-alt="Cover"}](https://observatorinatura.cat/documents/3/observatori-boscosmatollars.pdf)
+
+[Estat de la Natura a Catalunya 2020: Boscos i matollars](https://observatorinatura.cat/documents/3/observatori-boscosmatollars.pdf){.vtitle}
+
+[Observatori del Patrimoni Natural i la Biodiversitat]{.meta}
+:::
+
+::: {.video}
+[[Ecologistas en Acción]{.vthumb-text}](https://www.ecologistasenaccion.org/wp-content/uploads/2026/06/Por_un_ecologismo_del_fuego_2026.pdf){.vthumb}
+
+[Por un ecologismo del fuego](https://www.ecologistasenaccion.org/wp-content/uploads/2026/06/Por_un_ecologismo_del_fuego_2026.pdf){.vtitle}
+
+[Ecologistas en Acción · 2026]{.meta}
+:::
+
+::: {.video}
+[![](assets/img/projects/collab/miteco-red-natura.jpg){fig-alt="Cover"}](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/publicaciones/miteco-librolosincendiosenrednatura-pdfdigital2022_tcm30-550138.pdf)
+
+[Los incendios en la Red Natura 2000: situación, prevención y propuestas para una gestión integral](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/publicaciones/miteco-librolosincendiosenrednatura-pdfdigital2022_tcm30-550138.pdf){.vtitle}
+
+[Ministerio para la Transición Ecológica y el Reto Demográfico · 2022]{.meta}
+:::
+
+::: {.video}
+[[Val d'Aran]{.vthumb-text}](https://tauler.seu-e.cat/detall?idEns=8103980001&idEdicte=354679){.vthumb}
+
+[Plan Estrategic de Gestion Sostenibla deth Regim de Huec ena Val d'Aran](https://tauler.seu-e.cat/detall?idEns=8103980001&idEdicte=354679){.vtitle}
+
+[Val d'Aran · public notice, 2022]{.meta}
+:::
+
 :::

@@ -37,3 +37,9 @@ Peer-reviewed journal articles. Full list on [ORCID](https://orcid.org/0000-0001
 ::: {.publications}
 {{< include _publications.md >}}
 :::
+
+## Other publications
+
+::: {.todo}
+Book chapters, technical reports, conference papers and other non-journal publications.
+:::
