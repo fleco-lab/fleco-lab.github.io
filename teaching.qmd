@@ -23,15 +23,3 @@ All courses are taught at the Universitat de Lleida in the 2026–2027 academic 
 <li>**Environmental Cartography Analysis**, Degree in Biology, Universitat Autònoma de Barcelona. Teaching assistant. <span class="meta">· 2017–2018</span></li>
 <li>**Exploration of the Natural Environment**, Degree in Biology, Universitat Autònoma de Barcelona. Teaching assistant. <span class="meta">· 2016–2018</span></li>
 </ul>
-
-## Supervision
-
-::: {.todo}
-Optional: PhD, MSc and BSc theses supervised or in progress, and an invitation for students interested in a thesis with the group.
-:::
-
-## Teaching materials
-
-::: {.todo}
-Optional: links to course materials, tutorials or open notebooks (they can also live in Repos).
-:::
