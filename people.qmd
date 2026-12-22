@@ -14,7 +14,7 @@ Andrea Duane is a fire ecologist and Distinguished Serra Húnter Senior Professo
 
 Her research reconstructs historical fire regimes, measures how far current fires depart from them, and projects future fire dynamics. She also studies the causes, behavior and impacts of extreme forest fires, and how forest management can reduce fire risk while maintaining ecosystem services. She works closely with firefighting, prevention and natural resource management agencies.
 
-<p class="links"><span class="email">andrea.duane [at] udl.cat</span> · [ORCID](https://orcid.org/0000-0001-7687-4546) · [GitHub](https://github.com/AndreaDuane)</p>
+<p class="links"><span class="email">andrea.duane [at] udl.cat</span> · [Google Scholar](https://scholar.google.com/citations?user=hwMqq_AAAAAJ) · [ORCID](https://orcid.org/0000-0001-7687-4546) · [GitHub](https://github.com/AndreaDuane)</p>
 :::
 :::
 

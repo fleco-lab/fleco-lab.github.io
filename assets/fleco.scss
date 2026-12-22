@@ -236,3 +236,9 @@ table.alumni td, table.alumni th { padding: 0.5rem 0.75rem 0.5rem 0; }
   .project { grid-template-columns: 1fr; gap: 0.8rem; }
   .project-img img { width: 100%; }
 }
+
+// ---------- Partner logos (home) ----------
+.partners { text-align: center; }
+.partners > p { max-width: 680px; margin: 0 auto 2rem; }
+.partner-logos p { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem; margin: 0; }
+.partner-logos img { height: 120px; width: auto; max-width: 100%; border-radius: 4px; }

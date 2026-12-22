@@ -73,6 +73,19 @@ One sentence.
 :::
 :::
 
+::: {.band .white .column-screen}
+::: {.inner .partners}
+## Collaborating institutions {.section}
+
+FLECO Lab collaborates with the Forest Science and Technology Centre of Catalonia (CTFC) and the University of California, Davis.
+
+::: {.partner-logos}
+[![](assets/img/partners/ctfc.png){fig-alt="CTFC logo"}](https://www.ctfc.cat/)
+[![](assets/img/partners/ucdavis.png){fig-alt="UC Davis logo"}](https://www.ucdavis.edu/)
+:::
+:::
+:::
+
 ::: {.band .sand .column-screen}
 ::: {.inner .contact-home}
 ## Contact {.section}
