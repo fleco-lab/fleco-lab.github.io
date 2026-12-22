@@ -7,11 +7,11 @@ title: "Teaching"
 All courses are taught at the Universitat de Lleida in the 2026–2027 academic year.
 
 <ul class="entries">
-<li>**Forest Fires in NE Spain** <span class="meta">· MEDfOR Master</span></li>
-<li>**Mediterranean Forest Management** <span class="meta">· MEDfOR Master</span></li>
-<li>**Adaptive Forest Management for the Bioeconomy** <span class="meta">· MEDfOR Master</span></li>
-<li>**Ecology** <span class="meta">· Degree in Forestry</span></li>
-<li>**Integrated Practicals III** <span class="meta">· Degree in Forestry</span></li>
+<li>**Forest Fires in NE Spain** <span class="meta">· Master in Mediterranean Forestry and Natural Resources Management (MEDfOR)</span></li>
+<li>**Mediterranean Forest Management** <span class="meta">· Master in Mediterranean Forestry and Natural Resources Management (MEDfOR)</span></li>
+<li>**Adaptive Forest Management for the Bioeconomy** <span class="meta">· Master in Mediterranean Forestry and Natural Resources Management (MEDfOR)</span></li>
+<li>**Ecology** <span class="meta">· Bachelor's Degree in Forestry Engineering</span></li>
+<li>**Integrated Practicals III** <span class="meta">· Bachelor's Degree in Forestry Engineering</span></li>
 </ul>
 
 ## Past teaching
