@@ -18,8 +18,15 @@ All courses are taught at the Universitat de Lleida in the 2026–2027 academic 
 
 <ul class="entries">
 <li>**Forest and Society**, University of California, Davis, USA. Guest lecture: *Fire regime changes and effects on ecosystems: a focus on California*. <span class="meta">· 2025</span></li>
-<li>**Course on Forest Fire Management** (*Curs en Gestió d'Incendis Forestals*), Professional Association of Environmental Scientists of Catalonia. Lecturer. <span class="meta">· 2023, 2025</span></li>
 <li>**Mediterranean Forests Master**, Universitat de Lleida. Lectures: *Global Changes and Fire Regimes*. <span class="meta">· 2016–2022</span></li>
 <li>**Environmental Cartography Analysis**, Degree in Biology, Universitat Autònoma de Barcelona. Teaching assistant. <span class="meta">· 2017–2018</span></li>
 <li>**Exploration of the Natural Environment**, Degree in Biology, Universitat Autònoma de Barcelona. Teaching assistant. <span class="meta">· 2016–2018</span></li>
+</ul>
+
+## Contributions to courses
+
+<ul class="entries">
+<li>**Course on Forest Fire Management** (*Curs en Gestió d'Incendis Forestals*), Professional Association of Environmental Scientists of Catalonia. Lecturer. <span class="meta">· 2023, 2025</span></li>
+<li>**[The Emergency Program (TEP)](https://www.emerprogram.com/)**, online wildfire training programme.</li>
+<li>**[Introduction to Integrated Fire Management. Living with Fire in a Changing World](https://capacitacion.fao.org/theme/continuum/infocourse.php?course=252&popup=1)**, FAO Campus (Food and Agriculture Organization of the United Nations), self-paced online course.</li>
 </ul>
