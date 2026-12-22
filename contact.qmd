@@ -22,15 +22,11 @@ Department, building and full postal address.
 ::: {}
 ## Email
 
-[name@udl.cat](mailto:name@udl.cat)
-
-::: {.todo}
-Group or PI email. If there is a group address, use that.
-:::
+andrea.duane [at] udl.cat
 
 ## Elsewhere
 
-[GitHub](#) · [Google Scholar](#) · [ORCID](#)
+[GitHub](https://github.com/AndreaDuane) · [ORCID](https://orcid.org/0000-0001-7687-4546)
 :::
 :::
 

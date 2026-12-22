@@ -77,9 +77,7 @@ One sentence.
 ::: {.inner .contact-home}
 ## Contact {.section}
 
-::: {.todo}
-Email of the group or PI
-:::
+Email: andrea.duane [at] udl.cat
 
 ::: {.todo}
 Department, building, campus, Universitat de Lleida, postal address

@@ -14,26 +14,23 @@ Andrea Duane is a fire ecologist and Distinguished Serra Húnter Senior Professo
 
 Her research reconstructs historical fire regimes, measures how far current fires depart from them, and projects future fire dynamics. She also studies the causes, behavior and impacts of extreme forest fires, and how forest management can reduce fire risk while maintaining ecosystem services. She works closely with firefighting, prevention and natural resource management agencies.
 
-<p class="links">[Email](#) · [ORCID](https://orcid.org/0000-0001-7687-4546) · [GitHub](https://github.com/AndreaDuane)</p>
+<p class="links"><span class="email">andrea.duane [at] udl.cat</span> · [ORCID](https://orcid.org/0000-0001-7687-4546) · [GitHub](https://github.com/AndreaDuane)</p>
 :::
 :::
 
-## Collaborators
+## Master students
 
 <ul class="people-list">
-<li>**Name Surname**, <span class="inst">Institution</span></li>
+<li>**Bernat Castañeda**, <span class="inst">Universitat de Lleida</span></li>
 </ul>
 
-::: {.todo}
-One line per person: name and institution.
-:::
-
-## Visitors
+## Alumni
 
 <ul class="people-list">
-<li>**Name Surname**, <span class="inst">Institution</span> <span class="meta">· Month–Month 20XX</span></li>
+<li>**Cheng-Ying Yang**, <span class="inst">Universitat de Lleida</span> <span class="meta">· Master student, 2025</span></li>
+<li>**Ana Gonçalves**, <span class="inst">University of Lisbon</span> <span class="meta">· Visiting scholar, 2024</span></li>
+<li>**Paula Tiara**, <span class="inst">Universidad Católica de Chile</span> <span class="meta">· Master student, 2023</span></li>
+<li>**Marcelo Miranda**, <span class="inst">Universidad Católica de Chile</span> <span class="meta">· Visiting scholar, 2021</span></li>
+<li>**Gabriela Romero**, <span class="inst">Universitat Autònoma de Barcelona</span> <span class="meta">· Master student, 2020</span></li>
+<li>**Francisco Aguayo**, <span class="inst">Universidad Católica de Chile</span> <span class="meta">· Master student, 2019</span></li>
 </ul>
-
-::: {.todo}
-One line per visitor: name, home institution and dates of the stay.
-:::
