@@ -22,7 +22,7 @@ One sentence on why the group does outreach (optional).
 
 [“Todo pronostica a un empeoramiento de los incendios forestales”](https://www.youtube.com/shorts/9cSxn1zqYn4){.vtitle}
 
-[Published by Agencia SINC · YouTube · Spanish · 2026]{.meta}
+[Published by Agencia SINC · YouTube · Spanish · 7 August 2026]{.meta}
 :::
 
 ::: {.video}
@@ -54,7 +54,7 @@ One sentence on why the group does outreach (optional).
 
 [Wildfire session at the Parliament of Catalonia: presentation to the Study Committee on Forest Fire Prevention and Management](https://www.parlament.cat/ext/f?p=700:15:0:::15:P15_ID_VIDEO,P15_ID_AGRUPACIO:14627002,17489){.vtitle}
 
-[Published by Parlament de Catalunya · Canal Parlament · 25 July 2023]{.meta}
+[Published by Parlament de Catalunya · Canal Parlament · Catalan · 25 July 2023]{.meta}
 :::
 
 ::: {.video}
