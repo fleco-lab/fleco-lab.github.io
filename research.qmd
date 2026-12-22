@@ -66,7 +66,9 @@ Shrublands cover 28% of California but have received far less field biomass samp
 
 ::: {.project}
 ::: {.project-img}
-![](assets/img/projects/resfire.jpg){fig-alt="Wildfire smoke over a forested hillside"}
+![](assets/img/projects/resfire.jpg){fig-alt="Low-intensity surface fire in a pine forest"}
+
+[Photo: Andrea Duane]{.credit}
 :::
 ::: {.project-text}
 #### RESFIRE: Assessing the potential of restoring ecological fire regimes as a nature-based solution to extreme wildfires in Mediterranean ecosystems

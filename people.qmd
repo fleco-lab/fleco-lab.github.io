@@ -5,9 +5,8 @@ title: "People"
 ## Principal investigator
 
 ::: {.member}
-::: {.img-ph}
-Photo
-:::
+![](assets/img/people/andrea-duane.jpg){fig-alt="Andrea Duane"}
+
 ::: {}
 <p class="role">Principal investigator</p>
 ### Andrea Duane
