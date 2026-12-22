@@ -105,7 +105,7 @@ Part of California's Wildfire and Forest Resilience Action Plan, this program mo
 
 [CAL FIRE · California · 2023–2026]{.meta}
 
-This project updates and improves datasets, models and tools that support California's forest and wildfire policy and management. It assesses the probable extent of burning before Euro-American settlement across California, by ecosystem and subregion, providing the fire rotation data needed to estimate pre-settlement fire emissions with current emissions models. These estimates are also used to improve statewide maps of Fire Return Interval Departure (FRID), together with alternative base vegetation maps that fill geographic gaps in the current method.
+This project updates and improves datasets, models and tools that support California's forest and wildfire policy and management. It assesses the probable extent of burning before Euro-American settlement across California, by ecosystem and subregion, providing the fire rotation data needed to estimate pre-settlement fire emissions with current emissions models. The improved fire regime data will also be used to refine statewide maps of Fire Return Interval Departure (FRID), together with alternative base vegetation maps that fill geographic gaps in the current method.
 :::
 :::
 
