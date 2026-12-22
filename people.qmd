@@ -24,7 +24,7 @@ Her research reconstructs historical fire regimes, measures how far current fire
 <li>**Bernat Castañeda**, <span class="inst">Universitat de Lleida</span></li>
 </ul>
 
-## Alumni
+## Past members
 
 <ul class="people-list">
 <li>**Cheng-Ying Yang**, <span class="inst">Universitat de Lleida</span> <span class="meta">· Master student, 2025</span></li>

@@ -2,17 +2,27 @@
 title: "Teaching"
 ---
 
-::: {.todo}
-One or two sentences on the group's teaching (degrees, subjects, languages of instruction).
-:::
+## Current courses
 
-## Courses
+All courses are taught at the Universitat de Lleida in the 2026–2027 academic year.
 
-| Course | Degree | Semester | Language |
-|---|---|---|---|
-| *Course name* | *Degree, Universitat de Lleida* | *Fall / Spring* | *English / Catalan / Spanish* |
+<ul class="entries">
+<li>**Forest Fires in NE Spain** <span class="meta">· MEDfOR Master</span></li>
+<li>**Mediterranean Forest Management** <span class="meta">· MEDfOR Master</span></li>
+<li>**Adaptive Forest Management for the Bioeconomy** <span class="meta">· MEDfOR Master</span></li>
+<li>**Ecology** <span class="meta">· Degree in Forestry</span></li>
+<li>**Integrated Practicals III** <span class="meta">· Degree in Forestry</span></li>
+</ul>
 
-: {tbl-colwidths="[40,35,12,13]"}
+## Past teaching
+
+<ul class="entries">
+<li>**Forest and Society**, University of California, Davis, USA. Guest lecture: *Fire regime changes and effects on ecosystems: a focus on California*. <span class="meta">· 2025</span></li>
+<li>**Course on Forest Fire Management** (*Curs en Gestió d'Incendis Forestals*), Professional Association of Environmental Scientists of Catalonia. Lecturer. <span class="meta">· 2023, 2025</span></li>
+<li>**Mediterranean Forests Master**, Universitat de Lleida. Lectures: *Global Changes and Fire Regimes*. <span class="meta">· 2016–2022</span></li>
+<li>**Environmental Cartography Analysis**, Degree in Biology, Universitat Autònoma de Barcelona. Teaching assistant. <span class="meta">· 2017–2018</span></li>
+<li>**Exploration of the Natural Environment**, Degree in Biology, Universitat Autònoma de Barcelona. Teaching assistant. <span class="meta">· 2016–2018</span></li>
+</ul>
 
 ## Supervision
 
