@@ -2,6 +2,8 @@
 title: "Outreach & media"
 ---
 
+![](assets/img/outreach-page.jpg){.page-photo fig-alt="Burned forest and fields after a wildfire"}
+
 ::: {.todo}
 One sentence on why the group does outreach (optional).
 :::

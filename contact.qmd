@@ -2,6 +2,8 @@
 title: "Contact"
 ---
 
+![](assets/img/contact-page.jpg){.page-photo fig-alt="Aerial view of a burned landscape"}
+
 ::: {.contact-grid}
 ::: {}
 ## Address
