@@ -2,6 +2,8 @@
 title: "Teaching"
 ---
 
+![](assets/img/teaching-page.jpg){.page-photo fig-alt="Andrea Duane working a fire line with a hand tool during a prescribed burn"}
+
 ## Current courses
 
 All courses are taught at the Universitat de Lleida in the 2026–2027 academic year.

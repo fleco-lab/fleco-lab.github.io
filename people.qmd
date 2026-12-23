@@ -18,6 +18,13 @@ Her research reconstructs historical fire regimes, measures how far current fire
 :::
 :::
 
+::: {.photo-row}
+![](assets/img/people/burnboss-1.jpg){fig-alt="Andrea Duane briefing a crew in the forest"}
+![](assets/img/people/burnboss-2.jpg){fig-alt="Andrea Duane pointing at a map on a screen at the command post"}
+![](assets/img/people/burnboss-3.jpg){fig-alt="Andrea Duane speaking at the command post"}
+:::
+<p class="photo-caption">Andrea Duane as burn boss at WTREX Quijota.</p>
+
 ## Master students
 
 <ul class="people-list">

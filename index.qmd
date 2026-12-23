@@ -24,9 +24,7 @@ Three or four sentences on what the group studies, where, and how (field work, r
 :::
 
 ::: {.round-photo}
-::: {.img-ph}
-Square photo from the field
-:::
+![](assets/img/field.jpg){fig-alt="Surface fire in a pine forest during a prescribed burn"}
 :::
 :::
 :::

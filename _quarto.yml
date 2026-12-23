@@ -12,6 +12,7 @@ project:
     - icon-192.png
     - icon-512.png
     - .nojekyll
+    - assets/img/*.jpg
 
 website:
   title: "FLECO Lab"

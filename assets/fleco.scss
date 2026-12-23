@@ -78,7 +78,7 @@ body:has(.banner) .nav-footer { margin-top: 0; }
   position: relative;
   color: #fff;
 }
-.banner::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.18); }
+.banner::before { content: ""; position: absolute; inset: 0; background: rgba(0,0,0,.32); }
 .banner > * { position: relative; }
 .banner .inner { max-width: 1100px; margin: 0 auto; padding: 5.5rem 1.25rem 4.5rem; }
 .banner .banner-title { font-family: "Noto Sans", sans-serif; line-height: 1.15; color: #fff; font-size: 3rem; font-weight: 400; margin: 0 0 .4rem; }
@@ -310,3 +310,11 @@ h3.media-year { font-size: 1.15rem; color: $fleco-green-700; margin: 1.5rem 0 0.
 .ig-caption { margin: 0.8rem 1rem 0.3rem; font-size: 0.92rem; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
 .ig-date { display: block; margin: 0 1rem 0.9rem; font-size: 0.8rem; color: $fleco-grey; }
 .ig-follow { margin-top: 0.5rem; }
+
+// ---------- Photo row (People) ----------
+.photo-row { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin: 2rem 0 0.4rem; }
+.photo-row p { margin: 0; display: contents; }
+.photo-row img { width: 100%; aspect-ratio: 3 / 4; object-fit: cover; display: block; }
+@media (max-width: 560px) { .photo-row { grid-template-columns: 1fr 1fr; } .photo-row img:last-child { display: none; } }
+.photo-caption { font-size: 0.85rem; color: $fleco-grey; margin: 0 0 2rem; }
+img.page-photo { width: 100%; aspect-ratio: 2.4 / 1; object-fit: cover; display: block; margin: 0.5rem 0 2rem; }
