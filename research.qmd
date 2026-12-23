@@ -6,6 +6,8 @@ title: "Research"
 A short paragraph introducing the group's research questions as a whole.
 :::
 
+FLECO Lab is part of FORESTREAM (Forest and River Dynamics Research Group), a research group of the Universitat de Lleida recognised and funded by the Generalitat de Catalunya.
+
 ## Research lines
 
 ### Research line 1
