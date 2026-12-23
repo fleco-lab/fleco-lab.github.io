@@ -56,7 +56,7 @@ Causes and consequences of extreme wildfire events around the world.
 
 ### Fire impacts on ecosystems
 
-How changing fire regimes affect vegetation, soils and biodiversity.
+How changing fire regimes affect vegetation, soils, biodiversity and carbon emissions.
 :::
 
 ::: {.card-item}
