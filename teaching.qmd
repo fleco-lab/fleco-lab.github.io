@@ -26,7 +26,7 @@ All courses are taught at the Universitat de Lleida in the 2026–2027 academic 
 ## Contributions to courses
 
 <ul class="entries">
-<li>**Course on Forest Fire Management** (*Curs en Gestió d'Incendis Forestals*), Professional Association of Environmental Scientists of Catalonia. Lecturer. <span class="meta">· 2023, 2025</span></li>
+<li>**[Course on Forest Fire Management](https://www.coamb.cat/curs/gestio-incendis-forestals-3a-edicio/)** (*Curs en Gestió d'Incendis Forestals*), Professional Association of Environmental Scientists of Catalonia. Lecturer. <span class="meta">· 2023, 2025</span></li>
 <li>**[The Emergency Program (TEP)](https://www.emerprogram.com/)**, online wildfire training programme.</li>
 <li>**[Introduction to Integrated Fire Management. Living with Fire in a Changing World](https://capacitacion.fao.org/theme/continuum/infocourse.php?course=252&popup=1)**, FAO Campus (Food and Agriculture Organization of the United Nations), self-paced online course.</li>
 </ul>
