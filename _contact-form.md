@@ -1,6 +1,6 @@
-<!-- Shared contact form (People > Join us, Contact). Replace FORM_ID with the Formspree form ID (formspree.io/f/FORM_ID). -->
+<!-- Shared contact form (People > Join us, Contact). Formspree form: https://formspree.io/f/xrpkoloo. -->
 ```{=html}
-<form class="contact-form" action="https://formspree.io/f/FORM_ID" method="POST">
+<form class="contact-form" action="https://formspree.io/f/xrpkoloo" method="POST">
 <div class="row-2">
 <label>Name<input type="text" name="name" required autocomplete="name"></label>
 <label>Email<input type="email" name="email" required autocomplete="email"></label>
