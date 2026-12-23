@@ -331,3 +331,8 @@ img.rl-photo { width: 100%; aspect-ratio: 2.2 / 1; object-fit: cover; display: b
 .rl-pair p { display: contents; }
 .rl-pair img { width: 100%; aspect-ratio: 1.1 / 1; object-fit: cover; display: block; }
 #research-lines ~ section h3, .level3 > h3 { margin-top: 2.5rem; }
+.cards.five { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.75rem; }
+.cards.five .card-item { flex: 0 1 calc((100% - 3.5rem) / 3); min-width: 0; }
+@media (max-width: 900px) { .cards.five .card-item { flex-basis: calc((100% - 1.75rem) / 2); } }
+@media (max-width: 560px) { .cards.five .card-item { flex-basis: 100%; } }
+.rl-photo + .photo-caption, p:has(> img.rl-photo) + .photo-caption { margin-top: -0.8rem; margin-bottom: 1.2rem; }

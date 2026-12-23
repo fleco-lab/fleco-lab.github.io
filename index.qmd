@@ -18,7 +18,7 @@ page-layout: full
 ::: {}
 The Fire and Landscape Ecology Lab (FLECO) is a research group at the [Universitat de Lleida](https://www.udl.cat/).
 
-We study how fire regimes are changing, what drives extreme wildfires, how fire affects ecosystems, and how forest and landscape management can bring fire back as a natural process that makes landscapes more resilient.
+We study how fire regimes are changing, what drives extreme wildfires, how fire affects ecosystems, and how forest and landscape management can bring fire back as a natural process that makes landscapes more resilient. We also use satellites and drones to monitor fire and vegetation.
 :::
 
 ::: {.round-photo}
@@ -34,7 +34,7 @@ We study how fire regimes are changing, what drives extreme wildfires, how fire 
 
 ::: {.band .column-screen}
 ::: {.inner}
-::: {.cards .four}
+::: {.cards .five}
 ::: {.card-item}
 [![](assets/img/line-regimes.jpg){fig-alt="Open pine forest with grass and shrub understory"}](research.qmd)
 
@@ -65,6 +65,14 @@ How changing fire regimes affect vegetation, soils, biodiversity and carbon emis
 ### Forest and landscape management
 
 Recovering fire as a natural process, from prescribed burning to landscape planning, to build fire-resilient landscapes.
+:::
+
+::: {.card-item}
+[![](assets/img/line-remote.jpg){fig-alt="Aerial drone view of a burned landscape"}](research.qmd)
+
+### Remote sensing of fire and vegetation
+
+Monitoring fire and vegetation with satellites and drones, to standardise and compare observations across places and years.
 :::
 :::
 :::

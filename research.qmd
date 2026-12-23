@@ -8,17 +8,19 @@ FLECO Lab is part of FORESTREAM (Forest and River Dynamics Research Group), a re
 
 ### Fire regimes: characterisation, change and projection
 
-![](assets/img/rl-regimes.jpg){.rl-photo fig-alt="Aerial view of a burned landscape"}
+![](assets/img/rl-regimes.jpg){.rl-photo fig-alt="Burned forest and fields after a wildfire"}
 
 Every landscape has its own way of burning. How often fire returns, how large and how severe it becomes, and in which season it arrives together make up a fire regime, shaped over centuries by climate, vegetation and people. Much of our work begins by describing these regimes and asking how far today's fires have drifted from them.
 
 In Mediterranean landscapes, we have shown how fire spread patterns driven by synoptic weather shape where fires occur and how large they grow ([Duane et al. 2015](https://doi.org/10.1071/wf14040); [Duane & Brotons 2018](https://doi.org/10.1016/j.agrformet.2018.02.014)), and how the footprint of past fires conditions where and how later fires burn ([Duane et al. 2019](https://doi.org/10.1007/s10021-019-00340-6)). We have also traced how extreme fire severity has changed across Spain over more than three decades, and what drives it ([Alvarez et al. 2024](https://doi.org/10.1016/j.agrformet.2024.110185)).
 
-To look ahead, we build landscape fire models that integrate these spread patterns ([Duane et al. 2016](https://doi.org/10.1016/j.envsoft.2016.10.001)) and use them to project fire regimes under future climate and land use, keeping in view the global drivers that are pushing fire into new territory ([Duane et al. 2021](https://doi.org/10.1007/s10584-021-03066-4)). New ways of observing fire are part of this effort: we contribute to the science strategy of FireSat, an upcoming system for high-resolution fire monitoring from space ([Buma et al. 2026](https://doi.org/10.1186/s42408-026-00599-w)), and use fire progression data to measure how fast large wildfires spread and grow ([Duane et al. 2024](https://doi.org/10.3808/jei.202400526)).
+To look ahead, we build landscape fire models that integrate these spread patterns ([Duane et al. 2016](https://doi.org/10.1016/j.envsoft.2016.10.001)) and use them to project fire regimes under future climate and land use, keeping in view the global drivers that are pushing fire into new territory ([Duane et al. 2021](https://doi.org/10.1007/s10584-021-03066-4)). How we observe fire, from drones to satellites, is the focus of our work on remote sensing described below.
 
 ### Extreme wildfire events
 
-![](assets/img/rl-extreme.jpg){.rl-photo fig-alt="Standing dead trees after a forest fire"}
+![](assets/img/rl-extreme.jpg){.rl-photo fig-alt="Smoke column rising above a conifer forest during the Mosquito Fire"}
+
+<p class="photo-caption">Mosquito Fire, California, 2022. Public domain.</p>
 
 Some fires break the rules we thought we knew. Extreme wildfire events outpace suppression, cross whole landscapes in hours and leave lasting social and ecological marks. Understanding why they happen, and what makes them different from the fires of the past, is one of the central questions of our lab.
 
@@ -52,6 +54,16 @@ At the scale of the forest stand, this means understanding how management and pr
 At the scale of the landscape, it means thinking about how forests, shrublands and farmland fit together. We have identified the connectivity thresholds beyond which fire can run across a forested landscape under different weather conditions ([Duane et al. 2021](https://doi.org/10.1016/j.foreco.2021.119558)), and we work with fire and land managers on strategic plans that give fire a place in the landscape, in the Aran Valley in the Pyrenees ([Oliveres et al. 2025](https://doi.org/10.1186/s42408-024-00348-x)) and across Europe within the FIRE-RES project ([Duane et al. 2022](https://doi.org/10.3390/environsciproc2022017100)).
 
 None of this works without people. We have studied how stakeholders perceive fire management strategies as nature-based solutions in two Iberian biosphere reserves ([Lecina-Diaz et al. 2023](https://doi.org/10.5751/es-13907-280139)), because living with fire is as much a social choice as an ecological one.
+
+### Remote sensing of fire and vegetation
+
+![](assets/img/rl-remote.jpg){.rl-photo fig-alt="Aerial drone view of a burned landscape"}
+
+We cannot understand fire without watching it. Where fires burn, how severely, and how vegetation responds afterwards are questions that depend on consistent observation over large areas and long periods. Monitoring is the foundation on which fire science, and fire management, are built.
+
+Remote sensing and new technologies make it possible to standardise and harmonise these observations, so that fires in different places and years can be compared on the same terms. Drawing on the Landsat archive, we have mapped extreme fire severity across Spain from 1985 to 2018 ([Alvarez et al. 2024](https://doi.org/10.1016/j.agrformet.2024.110185)). Looking ahead, we contribute to the science strategy and priorities of FireSat, an upcoming system to monitor fires from space at high spatial and temporal resolution ([Buma et al. 2026](https://doi.org/10.1186/s42408-026-00599-w)).
+
+Drones bridge the gap between field plots and satellite images. We have explored how imagery from unmanned aircraft can serve as ground truth to classify burn severity in Landsat images ([Pla et al. 2017](https://doi.org/10.4995/raet.2017.7140)), detect thresholds of tree crown defoliation with multispectral vegetation indices ([Otsu et al. 2019](https://doi.org/10.3390/drones3040080)), and calibrate Sentinel-2 imagery to quantify damage to crops ([Pla et al. 2019](https://doi.org/10.3390/drones3020045)).
 
 ## Publications
 
