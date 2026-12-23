@@ -44,7 +44,7 @@ Characterising, modelling and projecting fire regimes and how they depart from h
 :::
 
 ::: {.card-item}
-[![](assets/img/line-extreme.jpg){fig-alt="Standing dead trees after a forest fire"}](research.qmd)
+[![](assets/img/line-extreme.jpg){fig-alt="Smoke column rising above a conifer forest during the Mosquito Fire"}](research.qmd)
 
 ### Extreme wildfire events
 

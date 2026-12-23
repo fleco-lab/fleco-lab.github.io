@@ -28,7 +28,7 @@ website:
     logo: assets/logo/fleco-horizontal-color.svg
     logo-alt: "FLECO Lab, Fire and Landscape Ecology Lab"
     title: false
-    collapse-below: lg
+    collapse-below: md
     right:
       - text: Home
         href: index.qmd
