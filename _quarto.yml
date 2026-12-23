@@ -49,6 +49,8 @@ website:
     background: "#F2EBDC"
     border: false
     center: |
+      [![](assets/img/partners/udl.png){.footer-udl fig-alt="Universitat de Lleida"}](https://www.udl.cat/){.footer-udl-link}
+
       © 2026 FLECO Lab · Fire and Landscape Ecology Lab · Universitat de Lleida · [Instagram](https://www.instagram.com/fleco_lab/)
 
 format:
