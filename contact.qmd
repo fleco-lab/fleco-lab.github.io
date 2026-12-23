@@ -8,15 +8,11 @@ title: "Contact"
 
 <address>
 FLECO Lab · Fire and Landscape Ecology Lab<br>
-*Department*<br>
-*Building, campus*<br>
+Department of Agricultural and Forest Sciences and Engineering<br>
+Building 4, ETSEA Campus<br>
 Universitat de Lleida<br>
-*Street, postcode* Lleida
+Av. Rovira Roure 191, 25198 Lleida, Spain
 </address>
-
-::: {.todo}
-Department, building and full postal address.
-:::
 :::
 
 ::: {}

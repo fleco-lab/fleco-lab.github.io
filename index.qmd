@@ -143,9 +143,9 @@ FLECO Lab collaborates with the Forest Science and Technology Centre of Cataloni
 
 Email: andrea.duane [at] udl.cat
 
-::: {.todo}
-Department, building, campus, Universitat de Lleida, postal address
-:::
+Department of Agricultural and Forest Sciences and Engineering<br>
+Building 4, ETSEA Campus, Universitat de Lleida<br>
+Av. Rovira Roure 191, 25198 Lleida, Spain
 
 [Lab member contact info](people.qmd) · [More contact details](contact.qmd)
 
