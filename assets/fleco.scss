@@ -285,3 +285,15 @@ h3.media-year { font-size: 1.15rem; color: $fleco-green-700; margin: 1.5rem 0 0.
 .outlet-strip li.wm img { width: auto; height: 26px; max-width: 160px; border-radius: 0; }
 .nav-footer .footer-udl-link { display: inline-block; text-decoration: none; margin-bottom: 0.4rem; }
 .nav-footer img.footer-udl { height: 44px; width: auto; }
+
+// ---------- Contact form ----------
+.contact-form { max-width: 640px; margin: 1rem 0 2.5rem; display: grid; gap: 1rem; }
+.contact-form .row-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; }
+@media (max-width: 560px) { .contact-form .row-2 { grid-template-columns: 1fr; } }
+.contact-form label { display: grid; gap: 0.3rem; font-size: 0.9rem; font-weight: 500; color: $fleco-green-900; }
+.contact-form input, .contact-form select, .contact-form textarea { font: inherit; font-weight: 400; padding: 0.55rem 0.7rem; border: 1px solid #C9CCC8; border-radius: 4px; background: #fff; color: $fleco-ink; }
+.contact-form input:focus, .contact-form select:focus, .contact-form textarea:focus { outline: 2px solid $fleco-green-200; border-color: $fleco-green-700; }
+.contact-form .hp { display: none; }
+.contact-form .privacy { font-size: 0.8rem; color: $fleco-grey; margin: 0; }
+.contact-form button { justify-self: start; padding: 0.55rem 1.6rem; border: none; border-radius: 4px; background: $fleco-green-900; color: #fff; font-weight: 500; cursor: pointer; }
+.contact-form button:hover { background: $fleco-green-700; }

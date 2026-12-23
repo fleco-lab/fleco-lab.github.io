@@ -30,8 +30,6 @@ andrea.duane [at] udl.cat
 :::
 :::
 
-## Prospective students and postdocs
+## Send us a message
 
-::: {.todo}
-A sentence on what to include when writing to the group (CV, interests, funding calls you plan to apply to).
-:::
+{{< include _contact-form.md >}}
