@@ -42,6 +42,11 @@ Peer-reviewed journal articles. Full list on [ORCID](https://orcid.org/0000-0001
 
 ## Other publications
 
+Book chapters, conference abstracts and other non-journal publications.
+
+- **Andrea Duane**, Lluís Brotons (2022). La evaluación de los impactos por incendios en la resiliencia de los hábitats forestales y matorrales no riparios. In *Los incendios en la Red Natura 2000: situación, prevención y propuestas para una gestión integral*, pp. 55–70. Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO). [PDF](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/publicaciones/miteco-librolosincendiosenrednatura-pdfdigital2022_tcm30-550138.pdf)
+- **Andrea Duane**, Antoni Trasobares, Elena Górriz-Mifsud, Laia Casafont, Sara Maltoni (2022). The FIRE-RES project: innovative technologies and socio-ecological-economic solutions for fire resilient territories in Europe. *Environmental Sciences Proceedings* 17, 100 (conference abstract). [doi:10.3390/environsciproc2022017100](https://doi.org/10.3390/environsciproc2022017100)
+
 ::: {.todo}
-Book chapters, technical reports, conference papers and other non-journal publications.
+More book chapters, technical reports and conference papers to come.
 :::
