@@ -2,35 +2,54 @@
 title: "Research"
 ---
 
-::: {.todo}
-A short paragraph introducing the group's research questions as a whole.
-:::
-
 FLECO Lab is part of FORESTREAM (Forest and River Dynamics Research Group), a research group of the Universitat de Lleida recognised and funded by the Generalitat de Catalunya.
 
 ## Research lines
 
-### Research line 1
+### Fire regimes: characterisation, change and projection
 
-::: {.img-ph .wide}
-Photo or figure for this line (optional).
+![](assets/img/rl-regimes.jpg){.rl-photo fig-alt="Aerial view of a burned landscape"}
+
+Every landscape has its own way of burning. How often fire returns, how large and how severe it becomes, and in which season it arrives together make up a fire regime, shaped over centuries by climate, vegetation and people. Much of our work begins by describing these regimes and asking how far today's fires have drifted from them.
+
+In Mediterranean landscapes, we have shown how fire spread patterns driven by synoptic weather shape where fires occur and how large they grow ([Duane et al. 2015](https://doi.org/10.1071/wf14040); [Duane & Brotons 2018](https://doi.org/10.1016/j.agrformet.2018.02.014)), and how the footprint of past fires conditions where and how later fires burn ([Duane et al. 2019](https://doi.org/10.1007/s10021-019-00340-6)). We have also traced how extreme fire severity has changed across Spain over more than three decades, and what drives it ([Alvarez et al. 2024](https://doi.org/10.1016/j.agrformet.2024.110185)).
+
+To look ahead, we build landscape fire models that integrate these spread patterns ([Duane et al. 2016](https://doi.org/10.1016/j.envsoft.2016.10.001)) and use them to project fire regimes under future climate and land use, keeping in view the global drivers that are pushing fire into new territory ([Duane et al. 2021](https://doi.org/10.1007/s10584-021-03066-4)). New ways of observing fire are part of this effort: we contribute to the science strategy of FireSat, an upcoming system for high-resolution fire monitoring from space ([Buma et al. 2026](https://doi.org/10.1186/s42408-026-00599-w)), and use fire progression data to measure how fast large wildfires spread and grow ([Duane et al. 2024](https://doi.org/10.3808/jei.202400526)).
+
+### Extreme wildfire events
+
+![](assets/img/rl-extreme.jpg){.rl-photo fig-alt="Standing dead trees after a forest fire"}
+
+Some fires break the rules we thought we knew. Extreme wildfire events outpace suppression, cross whole landscapes in hours and leave lasting social and ecological marks. Understanding why they happen, and what makes them different from the fires of the past, is one of the central questions of our lab.
+
+We have examined the global drivers behind these novel events, from weather and climate to fuel accumulation and landscape change ([Duane et al. 2021](https://doi.org/10.1007/s10584-021-03066-4)). Naming them consistently matters too: we have contributed to the debate on what the word “megafire” should mean ([Linley et al. 2022](https://doi.org/10.1111/geb.13499)), and developed a way to identify fires that are unusually large for their regional context in Europe, based on return period functions ([Duane et al. 2025](https://doi.org/10.1016/j.apgeog.2025.103539)).
+
+We also measure extreme fire behaviour directly. Working with the progression of 30 wildfires from around the world, we found new evidence of how fast these fires can spread and grow ([Duane et al. 2024](https://doi.org/10.3808/jei.202400526)).
+
+### Fire impacts on ecosystems
+
+![](assets/img/rl-impacts.jpg){.rl-photo fig-alt="Shrubland on a hillside"}
+
+When fire regimes change, ecosystems feel it long after the smoke clears. A forest that regenerates well after one fire may not recover from two in quick succession, and soil left bare by a severe fire may be lost to the next heavy storm. We study these consequences for vegetation, soils and biodiversity, from single stands to whole landscapes.
+
+We model how forests regenerate and grow after fire, linking stand dynamics to landscape change ([Canelles et al. 2019](https://doi.org/10.1016/j.ecolmodel.2019.05.001)), and how shifting fire regimes reshape pine–oak forest mosaics under global change ([Gil-Tena et al. 2016](https://doi.org/10.1007/s10342-016-0943-1)). We have looked at where fire burns most severely ([Alvarez et al. 2024](https://doi.org/10.1016/j.agrformet.2024.110185)) and at what may happen to soils when fire and extreme rainfall meet in a warmer Mediterranean ([Morán-Ordóñez et al. 2020](https://doi.org/10.1002/ldr.3694)).
+
+Beyond the Mediterranean, we have contributed to a global synthesis on fire and biodiversity in the Anthropocene ([Kelly et al. 2020](https://doi.org/10.1126/science.abb0355)), and closer to home to an assessment of how fire affects the resilience of forest and shrubland habitats in the Natura 2000 network in Spain ([Duane & Brotons 2022](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/publicaciones/miteco-librolosincendiosenrednatura-pdfdigital2022_tcm30-550138.pdf)).
+
+### Forest and landscape management
+
+::: {.rl-pair}
+![](assets/img/rl-stand.jpg){fig-alt="Firefighter lighting a prescribed burn with a drip torch"}
+![](assets/img/rl-landscape.jpg){fig-alt="Landscape mosaic of burned and unburned forest"}
 :::
 
-::: {.todo}
-One or two paragraphs: the question, why it matters, how we approach it. Link to key papers or projects where useful.
-:::
+Fire has shaped Mediterranean landscapes for millennia, yet for much of the last century the aim was to keep it out. Decades of exclusion have let fuels build up and landscapes grow more uniform, setting the stage for the fires we fear most. We believe part of the answer is to bring fire back: to recover it as a natural ecological process, and to use beneficial fire to make ecosystems and landscapes more resilient.
 
-### Research line 2
+At the scale of the forest stand, this means understanding how management and prescribed burning can reduce fire hazard while favouring fire-adapted communities, and how burn prescriptions will need to change as the climate warms ([Duane et al. 2019](https://doi.org/10.1016/j.scitotenv.2019.04.348)).
 
-::: {.todo}
-One or two paragraphs.
-:::
+At the scale of the landscape, it means thinking about how forests, shrublands and farmland fit together. We have identified the connectivity thresholds beyond which fire can run across a forested landscape under different weather conditions ([Duane et al. 2021](https://doi.org/10.1016/j.foreco.2021.119558)), and we work with fire and land managers on strategic plans that give fire a place in the landscape, in the Aran Valley in the Pyrenees ([Oliveres et al. 2025](https://doi.org/10.1186/s42408-024-00348-x)) and across Europe within the FIRE-RES project ([Duane et al. 2022](https://doi.org/10.3390/environsciproc2022017100)).
 
-### Research line 3
-
-::: {.todo}
-One or two paragraphs.
-:::
+None of this works without people. We have studied how stakeholders perceive fire management strategies as nature-based solutions in two Iberian biosphere reserves ([Lecina-Diaz et al. 2023](https://doi.org/10.5751/es-13907-280139)), because living with fire is as much a social choice as an ecological one.
 
 ## Publications
 
@@ -46,7 +65,3 @@ Book chapters, conference abstracts and other non-journal publications.
 
 - **Andrea Duane**, Lluís Brotons (2022). La evaluación de los impactos por incendios en la resiliencia de los hábitats forestales y matorrales no riparios. In *Los incendios en la Red Natura 2000: situación, prevención y propuestas para una gestión integral*, pp. 55–70. Ministerio para la Transición Ecológica y el Reto Demográfico (MITECO). [PDF](https://www.miteco.gob.es/content/dam/miteco/es/biodiversidad/publicaciones/miteco-librolosincendiosenrednatura-pdfdigital2022_tcm30-550138.pdf)
 - **Andrea Duane**, Antoni Trasobares, Elena Górriz-Mifsud, Laia Casafont, Sara Maltoni (2022). The FIRE-RES project: innovative technologies and socio-ecological-economic solutions for fire resilient territories in Europe. *Environmental Sciences Proceedings* 17, 100 (conference abstract). [doi:10.3390/environsciproc2022017100](https://doi.org/10.3390/environsciproc2022017100)
-
-::: {.todo}
-More book chapters, technical reports and conference papers to come.
-:::

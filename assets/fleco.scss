@@ -54,7 +54,8 @@ code { color: $fleco-rust; background: transparent; }
 
 // ---------- Navbar (dark green, white logo) ----------
 .navbar { padding-top: 0.35rem; padding-bottom: 0.35rem; box-shadow: none; border-bottom: 3px solid $fleco-terracotta; }
-.navbar .navbar-brand .navbar-logo { max-height: 92px; height: 92px; min-height: 0; object-fit: contain; }
+.navbar .navbar-brand .navbar-logo { max-height: 120px; height: 120px; min-height: 0; object-fit: contain; }
+@media (max-width: 991.98px) { .navbar .navbar-brand .navbar-logo { max-height: 84px; height: 84px; } }
 .navbar .nav-link { font-family: "Noto Sans", sans-serif; font-size: 0.95rem; }
 .navbar .nav-link.active { color: $fleco-rust !important; }
 
@@ -318,3 +319,15 @@ h3.media-year { font-size: 1.15rem; color: $fleco-green-700; margin: 1.5rem 0 0.
 @media (max-width: 560px) { .photo-row { grid-template-columns: 1fr 1fr; } .photo-row img:last-child { display: none; } }
 .photo-caption { font-size: 0.85rem; color: $fleco-grey; margin: 0 0 2rem; }
 img.page-photo { width: 100%; aspect-ratio: 2.4 / 1; object-fit: cover; display: block; margin: 0.5rem 0 2rem; }
+
+// ---------- Research lines ----------
+.cards.four { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 1.5rem; }
+@media (max-width: 1000px) { .cards.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 560px) { .cards.four { grid-template-columns: 1fr; } }
+.card-item > p:first-child { margin: 0; }
+.card-item > p:first-child a { display: block; }
+img.rl-photo { width: 100%; aspect-ratio: 2.2 / 1; object-fit: cover; display: block; margin: 0.6rem 0 1.2rem; }
+.rl-pair { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin: 0.6rem 0 1.2rem; }
+.rl-pair p { display: contents; }
+.rl-pair img { width: 100%; aspect-ratio: 1.1 / 1; object-fit: cover; display: block; }
+#research-lines ~ section h3, .level3 > h3 { margin-top: 2.5rem; }

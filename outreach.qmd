@@ -2,10 +2,6 @@
 title: "Outreach & media"
 ---
 
-::: {.todo}
-One sentence on why the group does outreach (optional).
-:::
-
 ## Videos
 
 ::: {.videos}
