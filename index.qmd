@@ -68,7 +68,7 @@ Recovering fire as a natural process, from prescribed burning to landscape plann
 :::
 
 ::: {.card-item}
-[![](assets/img/line-remote.jpg){fig-alt="Aerial drone view of a burned landscape"}](research.qmd)
+[![](assets/img/line-remote.jpg){fig-alt="Drone view of people standing in a burned pine forest"}](research.qmd)
 
 ### Remote sensing of fire and vegetation
 

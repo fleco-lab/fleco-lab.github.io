@@ -57,13 +57,13 @@ None of this works without people. We have studied how stakeholders perceive fir
 
 ### Remote sensing of fire and vegetation
 
-![](assets/img/rl-remote.jpg){.rl-photo fig-alt="Aerial drone view of a burned landscape"}
+![](assets/img/rl-remote.jpg){.rl-photo fig-alt="Drone view of a small group of people standing in a burned pine forest"}
 
 We cannot understand fire without watching it. Where fires burn, how severely, and how vegetation responds afterwards are questions that depend on consistent observation over large areas and long periods. Monitoring is the foundation on which fire science, and fire management, are built.
 
 Remote sensing and new technologies make it possible to standardise and harmonise these observations, so that fires in different places and years can be compared on the same terms. Drawing on the Landsat archive, we have mapped extreme fire severity across Spain from 1985 to 2018 ([Alvarez et al. 2024](https://doi.org/10.1016/j.agrformet.2024.110185)). Looking ahead, we contribute to the science strategy and priorities of FireSat, an upcoming system to monitor fires from space at high spatial and temporal resolution ([Buma et al. 2026](https://doi.org/10.1186/s42408-026-00599-w)).
 
-Drones bridge the gap between field plots and satellite images. We have explored how imagery from unmanned aircraft can serve as ground truth to classify burn severity in Landsat images ([Pla et al. 2017](https://doi.org/10.4995/raet.2017.7140)), detect thresholds of tree crown defoliation with multispectral vegetation indices ([Otsu et al. 2019](https://doi.org/10.3390/drones3040080)), and calibrate Sentinel-2 imagery to quantify damage to crops ([Pla et al. 2019](https://doi.org/10.3390/drones3020045)).
+Drones bridge the gap between field plots and satellite images. We have explored how imagery from unmanned aircraft can serve as ground truth to classify burn severity in Landsat images ([Pla et al. 2017](https://doi.org/10.4995/raet.2017.7140)), and how multispectral vegetation indices from drones can detect thresholds of tree crown defoliation ([Otsu et al. 2019](https://doi.org/10.3390/drones3040080)).
 
 ## Publications
 
