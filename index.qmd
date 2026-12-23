@@ -74,6 +74,48 @@ One sentence.
 :::
 
 ::: {.band .white .column-screen}
+::: {.inner .ig-band}
+## On Instagram {.section}
+
+```{=html}
+<div class="ig-feed" data-feed="https://feeds.behold.so/ZnR4Zaz2hnaOQVMq46qu" data-max="3"></div>
+<p class="ig-follow">Follow <a href="https://www.instagram.com/fleco_lab/">@fleco_lab</a> on Instagram.</p>
+<script>
+(function () {
+  var box = document.querySelector('.ig-feed');
+  if (!box || !window.fetch) return;
+  fetch(box.dataset.feed)
+    .then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(function (data) {
+      var posts = (data && data.posts ? data.posts : []).slice(0, +box.dataset.max || 3);
+      posts.forEach(function (p) {
+        var s = p.sizes || {};
+        var img = (s.medium && s.medium.mediaUrl) || (s.small && s.small.mediaUrl) || p.thumbnailUrl || p.mediaUrl;
+        if (!img || !p.permalink) return;
+        var a = document.createElement('a');
+        a.className = 'ig-post'; a.href = p.permalink; a.target = '_blank'; a.rel = 'noopener';
+        var im = document.createElement('img');
+        im.src = img; im.loading = 'lazy'; im.alt = p.altText || 'Instagram post by FLECO Lab';
+        a.appendChild(im);
+        var text = (p.prunedCaption || p.caption || '').trim();
+        if (text) { var c = document.createElement('p'); c.className = 'ig-caption'; c.textContent = text; a.appendChild(c); }
+        if (p.timestamp) {
+          var d = document.createElement('span'); d.className = 'ig-date';
+          d.textContent = new Date(p.timestamp).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+          a.appendChild(d);
+        }
+        box.appendChild(a);
+      });
+      if (box.children.length) box.classList.add('has-posts');
+    })
+    .catch(function () {});
+})();
+</script>
+```
+:::
+:::
+
+::: {.band .column-screen}
 ::: {.inner .partners}
 ## Funding {.section}
 
@@ -85,7 +127,7 @@ FLECO Lab is funded by the Serra Húnter Senior Programme of the Generalitat de 
 :::
 :::
 
-::: {.band .column-screen}
+::: {.band .white .column-screen}
 ::: {.inner .partners}
 ## Collaborating institutions {.section}
 

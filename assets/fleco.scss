@@ -297,3 +297,16 @@ h3.media-year { font-size: 1.15rem; color: $fleco-green-700; margin: 1.5rem 0 0.
 .contact-form .privacy { font-size: 0.8rem; color: $fleco-grey; margin: 0; }
 .contact-form button { justify-self: start; padding: 0.55rem 1.6rem; border: none; border-radius: 4px; background: $fleco-green-900; color: #fff; font-weight: 500; cursor: pointer; }
 .contact-form button:hover { background: $fleco-green-700; }
+
+// ---------- Instagram feed (Behold JSON) ----------
+.ig-band { text-align: center; }
+.ig-feed { display: none; }
+.ig-feed.has-posts { display: flex; justify-content: center; gap: 1.5rem; margin: 1.5rem 0 1rem; text-align: left; }
+.ig-feed .ig-post { flex: 0 1 calc((100% - 3rem) / 3); min-width: 0; }
+@media (max-width: 760px) { .ig-feed.has-posts { flex-direction: column; align-items: center; } .ig-feed .ig-post { flex: none; width: 100%; max-width: 420px; } }
+.ig-post { display: block; background: #fff; border-bottom: 3px solid $fleco-ochre; box-shadow: 0 1px 4px rgba(0,0,0,0.08); color: $fleco-ink; text-decoration: none; }
+.ig-post:hover { box-shadow: 0 2px 10px rgba(0,0,0,0.14); }
+.ig-post img { display: block; width: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.ig-caption { margin: 0.8rem 1rem 0.3rem; font-size: 0.92rem; line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+.ig-date { display: block; margin: 0 1rem 0.9rem; font-size: 0.8rem; color: $fleco-grey; }
+.ig-follow { margin-top: 0.5rem; }
