@@ -86,6 +86,7 @@ title: "Outreach & media"
 <li><img src="assets/img/media/outlets/nacio.png" alt=""><span>Nació Digital</span></li>
 <li class="wm"><img src="assets/img/media/outlets/regio7.png" alt="Regió7"></li>
 <li><img src="assets/img/media/outlets/sinc.png" alt=""><span>Agencia SINC</span></li>
+<li><span>elDiario.es</span></li>
 <li><img src="assets/img/media/outlets/climatica.png" alt=""><span>Climática</span></li>
 <li><img src="assets/img/media/outlets/critic.png" alt=""><span>Crític</span></li>
 <li class="wm"><img src="assets/img/media/outlets/articulo14.png" alt="Artículo 14"></li>
@@ -93,6 +94,7 @@ title: "Outreach & media"
 <li><img src="assets/img/media/outlets/bbva.png" alt=""><span>BBVA</span></li>
 <li><img src="assets/img/media/outlets/cienciaoberta.png" alt=""><span>Ciència Oberta</span></li>
 <li><img src="assets/img/media/outlets/vallfirest.png" alt=""><span>Vallfirest</span></li>
+<li><span>CREAF</span></li>
 </ul>
 
 ### 2026 {.media-year}
@@ -110,6 +112,8 @@ title: "Outreach & media"
 
 <ul class="media-list">
 <li><img src="assets/img/media/outlets/elpais.png" alt="El País logo" class="outlet-logo wordmark"><div>[La ola de incendios en la Península dispara la superficie afectada por las llamas en la UE por encima del millón de hectáreas](https://elpais.com/clima-y-medio-ambiente/2025-08-22/la-ola-de-incendios-en-la-peninsula-dispara-la-superficie-afectada-por-las-llamas-en-la-ue-por-encima-del-millon-de-hectareas.html)<br><span class="meta">El País · News · Spanish · 22 August 2025</span></div></li>
+<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Desobedecer para salvar tu casa puede acabar en tragedia: “El fuego es capaz de llevarse por delante pueblos enteros”](https://www.eldiario.es/sociedad/desobedecer-salvar-casa-acabar-tragedia-fuego-capaz-llevarse-delante-pueblos-enteros_1_12543663.html)<br><span class="meta">elDiario.es · News · Spanish · 20 August 2025</span></div></li>
+<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Verano catastrófico: 2025 es ya el peor año de incendios del siglo XXI y registra los fuegos más voraces de la historia](https://www.eldiario.es/sociedad/verano-catastrofico-2025-peor-ano-incendios-siglo-xxi-registra-fuegos-voraces-historia_1_12541617.html)<br><span class="meta">elDiario.es · News · Spanish · 18 August 2025</span></div></li>
 <li><img src="assets/img/media/outlets/elpais.png" alt="El País logo" class="outlet-logo wordmark"><div>[No son los pirómanos: quién o qué está detrás de los incendios](https://elpais.com/clima-y-medio-ambiente/2025-08-13/no-son-los-piromanos-quien-o-que-esta-detras-de-los-incendios.html)<br><span class="meta">El País · News · Spanish · 13 August 2025</span></div></li>
 <li><img src="assets/img/media/outlets/critic.png" alt="Crític logo" class="outlet-logo"><div>[Andrea Duane: “La probabilitat més alta d’incendi és als extrems del país: les Terres de l’Ebre i l’Empordà. Són zones on el vent és un gran motor”](https://www.elcritic.cat/entrevistes/andrea-duane-hi-ha-parts-de-catalunya-on-hi-ha-massa-pocs-incendis-241858)<br><span class="meta">Crític · Interview · Catalan · 26 June 2025</span></div></li>
 <li><img src="assets/img/media/outlets/3cat.png" alt="3CatInfo logo" class="outlet-logo"><div>[Andrea Duane, la investigadora catalana que estudia els incendis a Califòrnia](https://www.3cat.cat/3catinfo/andrea-duane-la-investigadora-catalana-que-estudia-els-incendis-a-california/noticia/3331158/)<br><span class="meta">3CatInfo · Profile · Catalan · 18 January 2025</span></div></li>
@@ -143,6 +147,7 @@ title: "Outreach & media"
 ### 2020 {.media-year}
 
 <ul class="media-list">
+<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Les cremes controlades redueixen el risc de patir grans incendis forestals](https://www.creaf.cat/ca/articles/les-cremes-controlades-redueixen-el-risc-de-patir-grans-incendis-forestals)<br><span class="meta">CREAF · News · Catalan · 25 November 2020</span></div></li>
 <li><img src="assets/img/media/outlets/lavanguardia.png" alt="La Vanguardia logo" class="outlet-logo wordmark"><div>[Andrea Duane, ambientóloga que apaga incendios forestales con matemáticas](https://www.lavanguardia.com/natural/cambio-climatico/20200802/482578974742/andrea-duane-ambientologa-apaga-incendios-forestales-matematicas.html)<br><span class="meta">La Vanguardia · Profile · Spanish · 2 August 2020</span></div></li>
 <li><img src="assets/img/media/outlets/bbva.png" alt="BBVA logo" class="outlet-logo"><div>[Drones para la prevención de incendios y proteger los bosques](https://www.bbva.com/es/drones-para-la-prevencion-de-incendios-y-proteger-los-bosques/)<br><span class="meta">BBVA · News · Spanish · 16 July 2020</span></div></li>
 <li><img src="assets/img/media/outlets/rtve.png" alt="RTVE logo" class="outlet-logo wordmark"><div>[Al teu costat](https://www.rtve.es/alacarta/audios/en-directe-a-radio-4/directe-radio-4-teu-costat-parroquia-santa-anna-barcelona/5601932/)<br><span class="meta">RTVE (Ràdio 4) · Radio · Catalan · 19 June 2020</span></div></li>

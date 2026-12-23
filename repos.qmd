@@ -65,6 +65,10 @@ Fire regime simulation model for the Aran Valley (Pyrenees), used to explore how
 <span class="meta">Regos et al. · Zenodo · 2023</span>
 </li>
 <li>
+[**FIRE-RES Transfer of Lessons Learned on Extreme wildfire Events to key stakeholders**](https://doi.org/10.5281/zenodo.7358310)<br>
+<span class="meta">Castellnou et al. · FIRE-RES deliverable D1.1 · Zenodo · 2022</span>
+</li>
+<li>
 [**El model MEDFIRE Val d'Aran. Disseny, inicialització, simulació i resultats**](https://doi.org/10.5281/zenodo.11238569)<br>
 <span class="meta">Duane, Brotons, Oliveres, Aquilué · in Catalan · Zenodo · 2020</span>
 </li>
