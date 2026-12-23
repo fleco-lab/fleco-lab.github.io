@@ -30,8 +30,7 @@ Three or four sentences on what the group studies, where, and how (field work, r
 :::
 :::
 
-<!-- Section header photo: assets/img/research.jpg -->
-::: {.banner .section-head .column-screen style="background-image: url('assets/img/research.jpg')"}
+::: {.banner .section-head .column-screen}
 ## Current research
 :::
 

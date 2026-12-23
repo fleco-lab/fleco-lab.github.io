@@ -2,8 +2,6 @@
 title: "Projects"
 ---
 
-![](assets/img/projects-page.jpg){.page-photo fig-alt="Landscape after a large wildfire, with burned and unburned forest patches"}
-
 ## Ongoing projects
 
 ::: {.project}

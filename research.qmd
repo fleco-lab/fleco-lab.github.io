@@ -2,8 +2,6 @@
 title: "Research"
 ---
 
-![](assets/img/research-page.jpg){.page-photo fig-alt="Prescribed burn in a mixed conifer forest, with a crew member holding a hand tool in the foreground"}
-
 ::: {.todo}
 A short paragraph introducing the group's research questions as a whole.
 :::
