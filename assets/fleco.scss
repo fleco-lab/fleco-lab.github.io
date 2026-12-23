@@ -278,3 +278,8 @@ table.alumni td, table.alumni th { padding: 0.5rem 0.75rem 0.5rem 0; }
 .outlet-strip img { width: 24px; height: 24px; object-fit: contain; border-radius: 4px; }
 h3.media-year { font-size: 1.15rem; color: $fleco-green-700; margin: 1.5rem 0 0.25rem; }
 .media-year + .media-list { margin-top: 0.25rem; margin-bottom: 1rem; }
+.media-list li { grid-template-columns: 64px minmax(0, 1fr); }
+.media-list .outlet-logo { width: 64px; }
+.media-list .outlet-logo.wordmark { padding: 4px; }
+.outlet-strip li.wm { padding: 0.4rem 0.9rem; }
+.outlet-strip li.wm img { width: auto; height: 26px; max-width: 160px; border-radius: 0; }

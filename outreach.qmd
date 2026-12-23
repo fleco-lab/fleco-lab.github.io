@@ -78,21 +78,21 @@ One sentence on why the group does outreach (optional).
 ## In the media
 
 <ul class="outlet-strip" aria-label="Media outlets">
-<li><span>El País</span></li>
-<li><span>La Vanguardia</span></li>
-<li><span>RTVE</span></li>
-<li><span>El Periódico</span></li>
+<li class="wm"><img src="assets/img/media/outlets/elpais.png" alt="El País"></li>
+<li class="wm"><img src="assets/img/media/outlets/lavanguardia.png" alt="La Vanguardia"></li>
+<li class="wm"><img src="assets/img/media/outlets/rtve.png" alt="RTVE"></li>
+<li class="wm"><img src="assets/img/media/outlets/elperiodico.png" alt="El Periódico"></li>
 <li><img src="assets/img/media/outlets/ara.png" alt=""><span>Ara</span></li>
 <li><img src="assets/img/media/outlets/3cat.png" alt=""><span>3Cat</span></li>
-<li><span>HuffPost</span></li>
+<li class="wm"><img src="assets/img/media/outlets/huffpost.png" alt="HuffPost"></li>
 <li><img src="assets/img/media/outlets/cope.png" alt=""><span>COPE</span></li>
 <li><img src="assets/img/media/outlets/puntavui.png" alt=""><span>El Punt Avui</span></li>
 <li><img src="assets/img/media/outlets/nacio.png" alt=""><span>Nació Digital</span></li>
-<li><span>Regió7</span></li>
+<li class="wm"><img src="assets/img/media/outlets/regio7.png" alt="Regió7"></li>
 <li><img src="assets/img/media/outlets/sinc.png" alt=""><span>Agencia SINC</span></li>
 <li><img src="assets/img/media/outlets/climatica.png" alt=""><span>Climática</span></li>
 <li><img src="assets/img/media/outlets/critic.png" alt=""><span>Crític</span></li>
-<li><span>Artículo 14</span></li>
+<li class="wm"><img src="assets/img/media/outlets/articulo14.png" alt="Artículo 14"></li>
 <li><img src="assets/img/media/outlets/5w.png" alt=""><span>Revista 5W</span></li>
 <li><img src="assets/img/media/outlets/bbva.png" alt=""><span>BBVA</span></li>
 <li><img src="assets/img/media/outlets/cienciaoberta.png" alt=""><span>Ciència Oberta</span></li>
@@ -102,19 +102,19 @@ One sentence on why the group does outreach (optional).
 ### 2026 {.media-year}
 
 <ul class="media-list">
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[La falta de prevención en España ante los incendios inextinguibles deja una hipoteca indeseada: “Vamos 20 años tarde”](https://www.huffingtonpost.es/planeta/la-falta-prevencion-espana-incendios-inextinguibles-deja-hipoteca-indeseada-vamos-20nos-tarde-f202608.html)<br><span class="meta">HuffPost · News · Spanish · 1 August 2026</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[“La prevención es la única parte del incendio que realmente podemos modular”](https://www.articulo14.es/internacional/la-prevencion-es-la-unica-parte-del-incendio-que-realmente-podemos-modular-20260731.html)<br><span class="meta">Artículo14 · Interview · Spanish · 31 July 2026</span></div></li>
+<li><img src="assets/img/media/outlets/huffpost.png" alt="HuffPost logo" class="outlet-logo wordmark"><div>[La falta de prevención en España ante los incendios inextinguibles deja una hipoteca indeseada: “Vamos 20 años tarde”](https://www.huffingtonpost.es/planeta/la-falta-prevencion-espana-incendios-inextinguibles-deja-hipoteca-indeseada-vamos-20nos-tarde-f202608.html)<br><span class="meta">HuffPost · News · Spanish · 1 August 2026</span></div></li>
+<li><img src="assets/img/media/outlets/articulo14.png" alt="Artículo 14 logo" class="outlet-logo wordmark"><div>[“La prevención es la única parte del incendio que realmente podemos modular”](https://www.articulo14.es/internacional/la-prevencion-es-la-unica-parte-del-incendio-que-realmente-podemos-modular-20260731.html)<br><span class="meta">Artículo14 · Interview · Spanish · 31 July 2026</span></div></li>
 <li><img src="assets/img/media/outlets/sinc.png" alt="Agencia SINC logo" class="outlet-logo"><div>[España se convierte en el país de la UE con más superficie forestal quemada](https://www.agenciasinc.es/Noticias/Espana-se-convierte-en-el-pais-de-la-UE-con-mas-superficie-forestal-quemada)<br><span class="meta">Agencia SINC · News · Spanish · 23 July 2026</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Marcharse puede ser catastrófico, porque muchas veces ya se ha perdido la ventana de oportunidad para evacuar](https://www.articulo14.es/internacional/marcharse-puede-ser-catastrofico-porque-muchas-veces-ya-se-ha-perdido-la-ventana-de-oportunidad-para-evacuar-20260712.html)<br><span class="meta">Artículo14 · Interview · Spanish · 12 July 2026</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Andrea Duane, investigadora: “Hay que gestionar los bosques de Catalunya como se hace en California”](https://www.elperiodico.com/es/medio-ambiente/20260307/andrea-duane-investigadora-traer-bosques-catalunya-gestion-california-dv-127448128)<br><span class="meta">El Periódico · Interview · Spanish · 7 March 2026</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Andrea Duane, investigadora: “Cal portar als boscos de Catalunya la gestió que es fa a Califòrnia”](https://www.regio7.cat/solsones/2026/03/01/cal-portar-als-boscos-catalunya-127293411.html)<br><span class="meta">Regió7 · Interview · Catalan · 1 March 2026</span></div></li>
+<li><img src="assets/img/media/outlets/articulo14.png" alt="Artículo 14 logo" class="outlet-logo wordmark"><div>[Marcharse puede ser catastrófico, porque muchas veces ya se ha perdido la ventana de oportunidad para evacuar](https://www.articulo14.es/internacional/marcharse-puede-ser-catastrofico-porque-muchas-veces-ya-se-ha-perdido-la-ventana-de-oportunidad-para-evacuar-20260712.html)<br><span class="meta">Artículo14 · Interview · Spanish · 12 July 2026</span></div></li>
+<li><img src="assets/img/media/outlets/elperiodico.png" alt="El Periódico logo" class="outlet-logo wordmark"><div>[Andrea Duane, investigadora: “Hay que gestionar los bosques de Catalunya como se hace en California”](https://www.elperiodico.com/es/medio-ambiente/20260307/andrea-duane-investigadora-traer-bosques-catalunya-gestion-california-dv-127448128)<br><span class="meta">El Periódico · Interview · Spanish · 7 March 2026</span></div></li>
+<li><img src="assets/img/media/outlets/regio7.png" alt="Regió7 logo" class="outlet-logo wordmark"><div>[Andrea Duane, investigadora: “Cal portar als boscos de Catalunya la gestió que es fa a Califòrnia”](https://www.regio7.cat/solsones/2026/03/01/cal-portar-als-boscos-catalunya-127293411.html)<br><span class="meta">Regió7 · Interview · Catalan · 1 March 2026</span></div></li>
 </ul>
 
 ### 2025 {.media-year}
 
 <ul class="media-list">
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[La ola de incendios en la Península dispara la superficie afectada por las llamas en la UE por encima del millón de hectáreas](https://elpais.com/clima-y-medio-ambiente/2025-08-22/la-ola-de-incendios-en-la-peninsula-dispara-la-superficie-afectada-por-las-llamas-en-la-ue-por-encima-del-millon-de-hectareas.html)<br><span class="meta">El País · News · Spanish · 22 August 2025</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[No son los pirómanos: quién o qué está detrás de los incendios](https://elpais.com/clima-y-medio-ambiente/2025-08-13/no-son-los-piromanos-quien-o-que-esta-detras-de-los-incendios.html)<br><span class="meta">El País · News · Spanish · 13 August 2025</span></div></li>
+<li><img src="assets/img/media/outlets/elpais.png" alt="El País logo" class="outlet-logo wordmark"><div>[La ola de incendios en la Península dispara la superficie afectada por las llamas en la UE por encima del millón de hectáreas](https://elpais.com/clima-y-medio-ambiente/2025-08-22/la-ola-de-incendios-en-la-peninsula-dispara-la-superficie-afectada-por-las-llamas-en-la-ue-por-encima-del-millon-de-hectareas.html)<br><span class="meta">El País · News · Spanish · 22 August 2025</span></div></li>
+<li><img src="assets/img/media/outlets/elpais.png" alt="El País logo" class="outlet-logo wordmark"><div>[No son los pirómanos: quién o qué está detrás de los incendios](https://elpais.com/clima-y-medio-ambiente/2025-08-13/no-son-los-piromanos-quien-o-que-esta-detras-de-los-incendios.html)<br><span class="meta">El País · News · Spanish · 13 August 2025</span></div></li>
 <li><img src="assets/img/media/outlets/critic.png" alt="Crític logo" class="outlet-logo"><div>[Andrea Duane: “La probabilitat més alta d’incendi és als extrems del país: les Terres de l’Ebre i l’Empordà. Són zones on el vent és un gran motor”](https://www.elcritic.cat/entrevistes/andrea-duane-hi-ha-parts-de-catalunya-on-hi-ha-massa-pocs-incendis-241858)<br><span class="meta">Crític · Interview · Catalan · 26 June 2025</span></div></li>
 <li><img src="assets/img/media/outlets/3cat.png" alt="3CatInfo logo" class="outlet-logo"><div>[Andrea Duane, la investigadora catalana que estudia els incendis a Califòrnia](https://www.3cat.cat/3catinfo/andrea-duane-la-investigadora-catalana-que-estudia-els-incendis-a-california/noticia/3331158/)<br><span class="meta">3CatInfo · Profile · Catalan · 18 January 2025</span></div></li>
 <li><img src="assets/img/media/outlets/climatica.png" alt="Climática logo" class="outlet-logo"><div>[Andrea Duane, experta en incendios forestales: «España también es muy vulnerable a grandes fuegos»](https://climatica.coop/entrevista-andrea-duane-incendios-los-angeles/)<br><span class="meta">Climática · Interview · Spanish · 16 January 2025</span></div></li>
@@ -124,7 +124,7 @@ One sentence on why the group does outreach (optional).
 ### 2024 {.media-year}
 
 <ul class="media-list">
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Aquel terrible verano de superincendios: pese a las mejoras, crece el riesgo de que se repita la debacle de 1994](https://elpais.com/clima-y-medio-ambiente/2024-08-21/aquel-terrible-verano-de-superincendios-pese-a-las-mejoras-crece-el-riesgo-de-que-se-repita-la-debacle-de-1994.html)<br><span class="meta">El País · News · Spanish · 21 August 2024</span></div></li>
+<li><img src="assets/img/media/outlets/elpais.png" alt="El País logo" class="outlet-logo wordmark"><div>[Aquel terrible verano de superincendios: pese a las mejoras, crece el riesgo de que se repita la debacle de 1994](https://elpais.com/clima-y-medio-ambiente/2024-08-21/aquel-terrible-verano-de-superincendios-pese-a-las-mejoras-crece-el-riesgo-de-que-se-repita-la-debacle-de-1994.html)<br><span class="meta">El País · News · Spanish · 21 August 2024</span></div></li>
 <li><img src="assets/img/media/outlets/cope.png" alt="COPE Catalunya logo" class="outlet-logo"><div>[Herrera a COPE Catalunya i Andorra](https://www.cope.es/emisoras/catalunya/barcelona-provincia/barcelona/audios/herrera-cope-catalunya-andorra-23-07-2024-1220h-20240723_2608860)<br><span class="meta">COPE Catalunya · Radio · Catalan · 23 July 2024</span></div></li>
 </ul>
 
@@ -132,7 +132,7 @@ One sentence on why the group does outreach (optional).
 
 <ul class="media-list">
 <li><img src="assets/img/media/outlets/5w.png" alt="Revista 5W logo" class="outlet-logo"><div>[Incendios](https://www.revista5w.com/podcast/incendios-85219)<br><span class="meta">Revista 5W · Podcast · Spanish · 4 June 2023</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Prova pionera a Espanya: la Vall d’Aran deixa avançar un incendi per millorar el bosc](https://www.elperiodico.cat/societat/20230323/prova-pionera-espanya-vall-daran-avanc-foc-prevencio-incendis-boscos-canejan-85027780)<br><span class="meta">El Periódico · News · Catalan · 23 March 2023</span></div></li>
+<li><img src="assets/img/media/outlets/elperiodico.png" alt="El Periódico logo" class="outlet-logo wordmark"><div>[Prova pionera a Espanya: la Vall d’Aran deixa avançar un incendi per millorar el bosc](https://www.elperiodico.cat/societat/20230323/prova-pionera-espanya-vall-daran-avanc-foc-prevencio-incendis-boscos-canejan-85027780)<br><span class="meta">El Periódico · News · Catalan · 23 March 2023</span></div></li>
 <li><img src="assets/img/media/outlets/cienciaoberta.png" alt="Ciència Oberta logo" class="outlet-logo"><div>[Andrea Duane: El foc forma part de l’ecosistema](https://www.cienciaoberta.cat/andrea-duane/)<br><span class="meta">Ciència Oberta · Interview · Catalan · 15 March 2023</span></div></li>
 </ul>
 
@@ -140,20 +140,20 @@ One sentence on why the group does outreach (optional).
 
 <ul class="media-list">
 <li><img src="assets/img/media/outlets/climatica.png" alt="Climática logo" class="outlet-logo"><div>[Crisis climática, cambios en el régimen natural de incendios y abandono rural: el cóctel explosivo en el incendio de Sierra Bermeja (Málaga)](https://climatica.coop/claves-incendio-sierra-bermeja-malaga/)<br><span class="meta">Climática · News · Spanish · 14 September 2021</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Andrea Duane: “Cada vez sufriremos más incendios forestales”](https://www.rtve.es/play/audios/24-horas/andrea-duane-cada-vez-sufriremos-mas-incendios-forestales/6020218/)<br><span class="meta">RTVE (Radio Nacional, 24 horas) · Radio · Spanish · 26 July 2021</span></div></li>
+<li><img src="assets/img/media/outlets/rtve.png" alt="RTVE logo" class="outlet-logo wordmark"><div>[Andrea Duane: “Cada vez sufriremos más incendios forestales”](https://www.rtve.es/play/audios/24-horas/andrea-duane-cada-vez-sufriremos-mas-incendios-forestales/6020218/)<br><span class="meta">RTVE (Radio Nacional, 24 horas) · Radio · Spanish · 26 July 2021</span></div></li>
 <li><img src="assets/img/media/outlets/vallfirest.png" alt="Vallfirest logo" class="outlet-logo"><div>[Los incendios de sexta generación llegarán al norte peninsular en los próximos 30 años](https://www.vallfirest.com/noticias/los-incendios-de-sexta-generacion-llegaran-al-norte-peninsular-en-los-proximos-30-anos)<br><span class="meta">Vallfirest · News · Spanish · 24 March 2021</span></div></li>
 </ul>
 
 ### 2020 {.media-year}
 
 <ul class="media-list">
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Andrea Duane, ambientóloga que apaga incendios forestales con matemáticas](https://www.lavanguardia.com/natural/cambio-climatico/20200802/482578974742/andrea-duane-ambientologa-apaga-incendios-forestales-matematicas.html)<br><span class="meta">La Vanguardia · Profile · Spanish · 2 August 2020</span></div></li>
+<li><img src="assets/img/media/outlets/lavanguardia.png" alt="La Vanguardia logo" class="outlet-logo wordmark"><div>[Andrea Duane, ambientóloga que apaga incendios forestales con matemáticas](https://www.lavanguardia.com/natural/cambio-climatico/20200802/482578974742/andrea-duane-ambientologa-apaga-incendios-forestales-matematicas.html)<br><span class="meta">La Vanguardia · Profile · Spanish · 2 August 2020</span></div></li>
 <li><img src="assets/img/media/outlets/bbva.png" alt="BBVA logo" class="outlet-logo"><div>[Drones para la prevención de incendios y proteger los bosques](https://www.bbva.com/es/drones-para-la-prevencion-de-incendios-y-proteger-los-bosques/)<br><span class="meta">BBVA · News · Spanish · 16 July 2020</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Al teu costat](https://www.rtve.es/alacarta/audios/en-directe-a-radio-4/directe-radio-4-teu-costat-parroquia-santa-anna-barcelona/5601932/)<br><span class="meta">RTVE (Ràdio 4) · Radio · Catalan · 19 June 2020</span></div></li>
+<li><img src="assets/img/media/outlets/rtve.png" alt="RTVE logo" class="outlet-logo wordmark"><div>[Al teu costat](https://www.rtve.es/alacarta/audios/en-directe-a-radio-4/directe-radio-4-teu-costat-parroquia-santa-anna-barcelona/5601932/)<br><span class="meta">RTVE (Ràdio 4) · Radio · Catalan · 19 June 2020</span></div></li>
 <li><img src="assets/img/media/outlets/ara.png" alt="Ara Balears logo" class="outlet-logo"><div>[La sagnia dels boscos verges](https://www.arabalears.cat/societat/sagnia-dels-boscos-verges-perdua_1_3161355.html)<br><span class="meta">Ara Balears · News · Catalan · 14 June 2020</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[L’Informatiu cap de setmana](https://www.rtve.es/alacarta/videos/linformatiu/linformatiu-cap-setmana-6-06-2020/5590531/)<br><span class="meta">RTVE (L’Informatiu) · TV · Catalan · 6 June 2020</span></div></li>
+<li><img src="assets/img/media/outlets/rtve.png" alt="RTVE logo" class="outlet-logo wordmark"><div>[L’Informatiu cap de setmana](https://www.rtve.es/alacarta/videos/linformatiu/linformatiu-cap-setmana-6-06-2020/5590531/)<br><span class="meta">RTVE (L’Informatiu) · TV · Catalan · 6 June 2020</span></div></li>
 <li><img src="assets/img/media/outlets/ara.png" alt="Ara (Diumenge) logo" class="outlet-logo"><div>[Austràlia crema](https://www.ara.cat/suplements/diumenge/Australiacrema_0_2383561631.html)<br><span class="meta">Ara (Diumenge) · Feature · Catalan · 19 January 2020</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Los incendios de Australia agravarán el cambio climático](https://www.lavanguardia.com/ciencia/20200116/472916754010/incendios-australia-cambio-climatico.html)<br><span class="meta">La Vanguardia · News · Spanish · 16 January 2020</span></div></li>
+<li><img src="assets/img/media/outlets/lavanguardia.png" alt="La Vanguardia logo" class="outlet-logo wordmark"><div>[Los incendios de Australia agravarán el cambio climático](https://www.lavanguardia.com/ciencia/20200116/472916754010/incendios-australia-cambio-climatico.html)<br><span class="meta">La Vanguardia · News · Spanish · 16 January 2020</span></div></li>
 </ul>
 
 ### 2019 {.media-year}
@@ -171,8 +171,8 @@ One sentence on why the group does outreach (optional).
 ### 2017 {.media-year}
 
 <ul class="media-list">
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Cuando el fuego regenera la naturaleza](https://www.pressreader.com/spain/la-vanguardia/20170804/281917363164420)<br><span class="meta">La Vanguardia · News · Spanish · 4 August 2017</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Europa entra en una nueva era de incendios forestales](https://www.lavanguardia.com/ciencia/20170624/423646506414/europa-entra-en-una-nueva-era-de-incendios-forestales.html)<br><span class="meta">La Vanguardia · News · Spanish · 24 June 2017</span></div></li>
+<li><img src="assets/img/media/outlets/lavanguardia.png" alt="La Vanguardia logo" class="outlet-logo wordmark"><div>[Cuando el fuego regenera la naturaleza](https://www.pressreader.com/spain/la-vanguardia/20170804/281917363164420)<br><span class="meta">La Vanguardia · News · Spanish · 4 August 2017</span></div></li>
+<li><img src="assets/img/media/outlets/lavanguardia.png" alt="La Vanguardia logo" class="outlet-logo wordmark"><div>[Europa entra en una nueva era de incendios forestales](https://www.lavanguardia.com/ciencia/20170624/423646506414/europa-entra-en-una-nueva-era-de-incendios-forestales.html)<br><span class="meta">La Vanguardia · News · Spanish · 24 June 2017</span></div></li>
 </ul>
 
 ### 2016 {.media-year}
@@ -186,8 +186,8 @@ One sentence on why the group does outreach (optional).
 
 <ul class="media-list">
 <li><img src="assets/img/media/outlets/cccb.png" alt="CCCB Lab logo" class="outlet-logo"><div>[La interacció entre els humans i el foc en un món canviant](https://www.cccb.org/ca/w/articles/la-interaccio-entre-els-humans-i-el-foc-en-un-mon-canviant)<br><span class="meta">Andrea Duane and Francisco Lloret · CCCB Lab · Catalan · 1 April 2025</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[El règim d’incendis a Catalunya: què està canviant? Tendències, perspectives i efectes sobre la vegetació](https://www.raco.cat/index.php/Atzavara/article/view/411443)<br><span class="meta">Andrea Duane · L’Atzavara, vol. 33, pp. 73–86 · Catalan · 2023</span></div></li>
-<li><span class="outlet-logo outlet-none" aria-hidden="true"></span><div>[Gestió forestal: quins reptes planteja un possible augment de la mobilització de fusta a Catalunya en ple s. XXI?](https://www.forestal.cat/bdds/imatges_db/revistes/document_1/REVISTA_9476300016069101.pdf)<br><span class="meta">Andrea Duane, Núria Aquilué, Quim Canelles, Oscar Garcia, Iolanda Domenjó, Marc Castellnou, Jordi Gené, Lluís Brotons and Antoni Trasobares · Catalunya Forestal, no. 146, pp. 20–22 · Catalan · November 2020</span></div></li>
+<li><img src="assets/img/media/outlets/atzavara.png" alt="L'Atzavara logo" class="outlet-logo wordmark"><div>[El règim d’incendis a Catalunya: què està canviant? Tendències, perspectives i efectes sobre la vegetació](https://www.raco.cat/index.php/Atzavara/article/view/411443)<br><span class="meta">Andrea Duane · L’Atzavara, vol. 33, pp. 73–86 · Catalan · 2023</span></div></li>
+<li><img src="assets/img/media/outlets/catforestal.png" alt="Catalunya Forestal logo" class="outlet-logo"><div>[Gestió forestal: quins reptes planteja un possible augment de la mobilització de fusta a Catalunya en ple s. XXI?](https://www.forestal.cat/bdds/imatges_db/revistes/document_1/REVISTA_9476300016069101.pdf)<br><span class="meta">Andrea Duane, Núria Aquilué, Quim Canelles, Oscar Garcia, Iolanda Domenjó, Marc Castellnou, Jordi Gené, Lluís Brotons and Antoni Trasobares · Catalunya Forestal, no. 146, pp. 20–22 · Catalan · November 2020</span></div></li>
 <li><img src="assets/img/media/outlets/directa.png" alt="Directa logo" class="outlet-logo"><div>[La lluita contra la crisi climàtica és una lluita per la justícia social](https://directa.cat/la-lluita-contra-la-crisi-climatica-es-una-lluita-per-la-justicia-social/)<br><span class="meta">Andrea Duane · Directa · Catalan · 7 January 2020</span></div></li>
 <li><img src="assets/img/media/outlets/directa.png" alt="Directa logo" class="outlet-logo"><div>[Convivint amb el foc](https://directa.cat/convivint-amb-el-foc/)<br><span class="meta">Andrea Duane · Directa · Catalan · 4 July 2019</span></div></li>
 </ul>
