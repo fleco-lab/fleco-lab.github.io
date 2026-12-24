@@ -343,3 +343,6 @@ img.rl-photo { width: 100%; aspect-ratio: 2.2 / 1; object-fit: cover; display: b
 @media (max-width: 900px) { .cards.five .card-item { flex-basis: calc((100% - 1.75rem) / 2); } }
 @media (max-width: 560px) { .cards.five .card-item { flex-basis: 100%; } }
 .rl-photo + .photo-caption, p:has(> img.rl-photo) + .photo-caption { margin-top: -0.8rem; margin-bottom: 1.2rem; }
+
+// Research photo credits (same look as project credits)
+.rl-credit { font-size: 0.75rem; color: $fleco-grey; line-height: 1.35; margin: -0.85rem 0 1.4rem; }

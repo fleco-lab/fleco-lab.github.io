@@ -10,6 +10,8 @@ FLECO Lab is part of FORESTREAM (Forest and River Dynamics Research Group), a re
 
 ![](assets/img/rl-regimes.jpg){.rl-photo fig-alt="Burned forest and fields after a wildfire"}
 
+<p class="rl-credit">Photo: Andrea Duane</p>
+
 Every landscape has its own way of burning. How often fire returns, how large and how severe it becomes, and in which season it arrives together make up a fire regime, shaped over centuries by climate, vegetation and people. Much of our work begins by describing these regimes and asking how far today's fires have drifted from them.
 
 In Mediterranean landscapes, we have shown how fire spread patterns driven by synoptic weather shape where fires occur and how large they grow ([Duane et al. 2015](https://doi.org/10.1071/wf14040); [Duane & Brotons 2018](https://doi.org/10.1016/j.agrformet.2018.02.014)), and how the footprint of past fires conditions where and how later fires burn ([Duane et al. 2019](https://doi.org/10.1007/s10021-019-00340-6)). We have also traced how extreme fire severity has changed across Spain over more than three decades, and what drives it ([Alvarez et al. 2024](https://doi.org/10.1016/j.agrformet.2024.110185)).
@@ -20,7 +22,7 @@ To look ahead, we build landscape fire models that integrate these spread patter
 
 ![](assets/img/rl-extreme.jpg){.rl-photo fig-alt="Smoke column rising above a conifer forest during the Mosquito Fire"}
 
-<p class="photo-caption">Mosquito Fire, California, 2022. Public domain.</p>
+<p class="rl-credit">Mosquito Fire, California, 2022. Photo: public domain</p>
 
 Some fires break the rules we thought we knew. Extreme wildfire events outpace suppression, cross whole landscapes in hours and leave lasting social and ecological marks. Understanding why they happen, and what makes them different from the fires of the past, is one of the central questions of our lab.
 
@@ -31,6 +33,8 @@ We also measure extreme fire behaviour directly. Working with the progression of
 ### Fire impacts on ecosystems
 
 ![](assets/img/rl-impacts.jpg){.rl-photo fig-alt="Shrubland on a hillside"}
+
+<p class="rl-credit">Photo: Andrea Duane</p>
 
 When fire regimes change, ecosystems feel it long after the smoke clears. A forest that regenerates well after one fire may not recover from two in quick succession, and soil left bare by a severe fire may be lost to the next heavy storm. We study these consequences for vegetation, soils and biodiversity, from single stands to whole landscapes.
 
@@ -47,9 +51,11 @@ Beyond the Mediterranean, we have contributed to a global synthesis on fire and 
 ![](assets/img/rl-landscape.jpg){fig-alt="Landscape mosaic of burned and unburned forest"}
 :::
 
+<p class="rl-credit">Photos: Andrea Duane</p>
+
 Fire has shaped Mediterranean landscapes for millennia, yet for much of the last century the aim was to keep it out. Decades of exclusion have let fuels build up and landscapes grow more uniform, setting the stage for the fires we fear most. We believe part of the answer is to bring fire back: to recover it as a natural ecological process, and to use beneficial fire to make ecosystems and landscapes more resilient.
 
-At the scale of the forest stand, this means understanding how management and prescribed burning can reduce fire hazard while favouring fire-adapted communities, and how burn prescriptions will need to change as the climate warms ([Duane et al. 2019](https://doi.org/10.1016/j.scitotenv.2019.04.348)).
+At the scale of the forest stand, this means understanding how management and prescribed burning can reduce fire hazard while favouring fire-adapted communities, and how burn prescriptions will need to change as the climate warms ([Duane et al. 2019](https://doi.org/10.1016/j.scitotenv.2019.04.348)). Bringing fire back also means checking what it does on the ground. With California State Parks, we evaluated the ecological effects of prescribed burns and fuel reduction treatments, measuring plots in planned burn units before treatment, shortly after burning and again a year later, so that each park could see what its burns had achieved ([Cal State Parks monitoring program](projects.qmd)).
 
 At the scale of the landscape, it means thinking about how forests, shrublands and farmland fit together. We have identified the connectivity thresholds beyond which fire can run across a forested landscape under different weather conditions ([Duane et al. 2021](https://doi.org/10.1016/j.foreco.2021.119558)), and we work with fire and land managers on strategic plans that give fire a place in the landscape, in the Aran Valley in the Pyrenees ([Oliveres et al. 2025](https://doi.org/10.1186/s42408-024-00348-x)) and across Europe within the FIRE-RES project ([Duane et al. 2022](https://doi.org/10.3390/environsciproc2022017100)).
 
@@ -58,6 +64,8 @@ None of this works without people. We have studied how stakeholders perceive fir
 ### Remote sensing of fire and vegetation
 
 ![](assets/img/rl-remote.jpg){.rl-photo fig-alt="Drone view of a small group of people standing in a burned pine forest"}
+
+<p class="rl-credit">Photo: Andrea Duane</p>
 
 We cannot understand fire without watching it. Where fires burn, how severely, and how vegetation responds afterwards are questions that depend on consistent observation over large areas and long periods. Monitoring is the foundation on which fire science, and fire management, are built.
 
