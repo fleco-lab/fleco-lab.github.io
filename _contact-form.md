@@ -16,7 +16,7 @@
 <label>Message<textarea name="message" rows="6" required></textarea></label>
 <input type="text" name="_gotcha" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
 <input type="hidden" name="_subject" value="FLECO Lab website: new message">
-<p class="privacy">Your name, email and message are used only to reply to you. Messages are delivered through Formspree, a service based in the United States. You can ask to see or delete your data at any time.</p>
+<p class="privacy">By sending this form, you consent to Andrea Duane processing your name, email and message to reply to you. Messages are delivered through Formspree, a service based in the United States. You can withdraw your consent or ask to see or delete your data at any time. More information: <a href="legal.html">Legal notice and privacy</a>.</p>
 <button type="submit">Send</button>
 </form>
 ```

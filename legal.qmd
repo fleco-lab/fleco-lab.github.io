@@ -1,0 +1,64 @@
+---
+title: "Legal notice and privacy"
+---
+
+[Versión en español](legal-es.qmd)
+
+## 1. Owner of this website
+
+This website is owned and run by Andrea Duane, who leads FLECO Lab (Fire and Landscape Ecology Lab), a research group at the Universitat de Lleida.
+
+- Owner: Andrea Duane
+- Postal address: Department of Agricultural and Forest Sciences and Engineering, Building 4, ETSEA Campus, Universitat de Lleida, Av. Rovira Roure 191, 25198 Lleida, Spain
+- Email: andrea.duane [at] udl.cat
+
+This is a non-commercial academic website. It has no user accounts, sells nothing and shows no advertising. It is a personal initiative of the lab leader and is not an official website of the Universitat de Lleida.
+
+## 2. Content, photos and logos
+
+Texts, photos and the FLECO Lab logo are by Andrea Duane unless otherwise stated. Texts under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), photos all rights reserved. If you would like to reuse a photo or text, please get in touch.
+
+Photos by other authors are credited in their captions and used with permission or under their own licence. The Mosquito Fire photo (California, 2022) is in the public domain.
+
+Logos of universities, funders, media outlets and partner institutions belong to their owners. They are shown only to identify the institution or the outlet where an item was published.
+
+Links to articles, videos and other websites lead to content managed by others. We are not responsible for that content or for the privacy practices of those websites.
+
+## 3. Privacy
+
+### 3.1 Data controller
+
+Andrea Duane, Department of Agricultural and Forest Sciences and Engineering, Building 4, ETSEA Campus, Universitat de Lleida, Av. Rovira Roure 191, 25198 Lleida, Spain. Email: andrea.duane [at] udl.cat.
+
+### 3.2 Contact form
+
+**What we collect.** Your name, your email address, the reason for your message and the message itself.
+
+**Why.** Only to reply to you and, if you write about joining the lab, to consider your request. We do not use your data for newsletters or marketing, and we do not sell it or pass it on, except to the service providers listed in 3.4.
+
+**Legal basis: your consent.** By sending the form, you consent to Andrea Duane processing your data for these purposes (Article 6(1)(a) of the General Data Protection Regulation). Sending the form is voluntary. You can withdraw your consent at any time by writing to the email address above; this does not affect processing carried out before you withdrew it.
+
+**How long we keep it.** Until your enquiry has been dealt with, and for no longer than 12 months. Messages are then deleted from the lab inbox and from Formspree.
+
+### 3.3 Visiting the website, cookies and local storage
+
+We do not use cookies, analytics or any other tracking, and we do not collect visitor statistics. The site stores one technical value in your browser (local storage) to remember which tab you selected on pages that have tabs; it contains no personal data. For this reason the website does not show a cookie banner.
+
+When you visit any website, your browser sends your IP address to the servers that deliver the page. Our hosting provider, and Behold on the home page, receive it in this way and may keep it in their server logs for security purposes. Fonts are hosted on this website and are not loaded from external services. Links to Instagram, YouTube and news outlets do not load anything from those services until you click them.
+
+### 3.4 Service providers and transfers outside the EU
+
+- **GitHub Pages** (GitHub, Inc., USA) hosts the website and logs the IP address of visitors for security purposes. GitHub is certified under the EU-US Data Privacy Framework and also uses the European Commission's Standard Contractual Clauses.
+- **Formspree** (Formspree, Inc., USA) receives contact form messages and forwards them to the lab email address. It is hosted on Amazon Web Services in the United States and relies on Standard Contractual Clauses as a data processor.
+- **Behold** (behold.so) delivers the latest posts from our Instagram account, \@fleco_lab, shown on the home page. When the home page loads, your browser requests the feed and images from Behold's servers, which receive your IP address. Behold states that it keeps IP addresses temporarily in server logs for security, and relies on Standard Contractual Clauses for transfers outside Europe.
+- **Email.** Messages from the form arrive at the lab email account at the Universitat de Lleida, where they are stored under the University's email service.
+
+### 3.5 Your rights
+
+You can ask for access to your data, and for its correction, deletion, restriction or portability, or object to its processing, by writing to andrea.duane [at] udl.cat. You can withdraw your consent at any time.
+
+If you think your data has not been handled properly, you can file a complaint with the Spanish Data Protection Agency ([Agencia Española de Protección de Datos](https://www.aepd.es)).
+
+### 3.6 Changes
+
+This page may be updated if the website changes. Last updated: December 2026.
