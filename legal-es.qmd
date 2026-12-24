@@ -17,7 +17,7 @@ Es un sitio web académico sin ánimo de lucro: no tiene cuentas de usuario, no 
 
 ## 2. Contenidos, fotos y logotipos
 
-Los textos, las fotos y el logotipo de FLECO Lab son de Andrea Duane salvo que se indique otra cosa. Los textos tienen licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) y las fotos, todos los derechos reservados. Si quieres reutilizar una foto o un texto, escríbenos.
+Los textos, las fotos y el logotipo de FLECO Lab son de Andrea Duane salvo que se indique otra cosa. Los textos tienen licencia [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.es) y las fotos, todos los derechos reservados. Si quieres reutilizar una foto, escríbenos.
 
 Las fotos de otros autores llevan su crédito en el pie y se usan con permiso o con su propia licencia. La foto del Mosquito Fire (California, 2022) es de dominio público.
 
