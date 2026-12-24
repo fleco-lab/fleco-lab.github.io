@@ -18,10 +18,9 @@ Her research reconstructs historical fire regimes, measures how far current fire
 :::
 :::
 
-::: {.photo-row}
+::: {.photo-row .two}
 ![](assets/img/people/burnboss-1.jpg){fig-alt="Andrea Duane briefing a crew in the forest"}
 ![](assets/img/people/burnboss-2.jpg){fig-alt="Andrea Duane pointing at a map on a screen at the command post"}
-![](assets/img/people/burnboss-3.jpg){fig-alt="Andrea Duane speaking at the command post"}
 :::
 <p class="photo-caption">Andrea Duane as burn boss at WTREX Quijota. Photos: &#64;wtrexquijota</p>
 
@@ -34,6 +33,7 @@ Her research reconstructs historical fire regimes, measures how far current fire
 ## Past members
 
 <ul class="people-list">
+<li>**Aymen Moghli** <span class="meta">· Postdoctoral researcher, 2023–2025</span></li>
 <li>**Cheng-Ying Yang**, <span class="inst">Universitat de Lleida</span> <span class="meta">· Master student, 2025</span></li>
 <li>**Ana Gonçalves**, <span class="inst">University of Lisbon</span> <span class="meta">· Visiting scholar, 2024</span></li>
 <li>**Paula Tiara**, <span class="inst">Universidad Católica de Chile</span> <span class="meta">· Master student, 2023</span></li>

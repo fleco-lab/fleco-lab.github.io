@@ -197,6 +197,16 @@ FIREfficient, coordinated by CTFC, built a platform to share lessons learned on 
 
 ::: {.collab}
 ::: {.video}
+[![](assets/img/projects/collab/wtrex-quijota.jpg){fig-alt="Group photo of the WTREX Quijota participants in fire gear in a pine forest"}](https://www.instagram.com/wtrexquijota)
+
+[WTREX Quijota](https://www.instagram.com/wtrexquijota){.vtitle}
+
+[Women-in-Fire Prescribed Fire Training Exchange · 2026]{.meta}
+
+[Photo: Sergio del Rey]{.credit}
+:::
+
+::: {.video}
 [![](assets/img/projects/collab/kjf-states-of-elevation.jpg){fig-alt="Runner on a rocky mountain summit at dusk"}](https://www.kilianjornetfoundation.org/ca/project/states-of-elevation/resiliencia/)
 
 [States of Elevation: Resiliència](https://www.kilianjornetfoundation.org/ca/project/states-of-elevation/resiliencia/){.vtitle}

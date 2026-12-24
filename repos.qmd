@@ -32,14 +32,6 @@ Fire regime simulation model for the Aran Valley (Pyrenees), used to explore how
 <span class="meta">Moghli, Karali, Varotsos, Giannakopoulos, Brotons, Duane · Zenodo · 2024</span>
 </li>
 <li>
-[**Historic Vegetation Map Central Valley**](https://doi.org/10.5281/zenodo.10408282)<br>
-<span class="meta">Duane · Zenodo · 2023</span>
-</li>
-<li>
-[**BpS California**](https://doi.org/10.5281/zenodo.10408238)<br>
-<span class="meta">Duane · Zenodo · 2023</span>
-</li>
-<li>
 [**'Megafire'—you may not like it, but you cannot avoid it**](https://doi.org/10.5281/zenodo.14020711)<br>
 <span class="meta">Linley et al. · data for the 2025 paper in *Global Ecology and Biogeography* · Zenodo · 2025</span>
 </li>
